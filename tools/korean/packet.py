@@ -4,8 +4,11 @@
     make   번역할 이벤트를 골라 에이전트에게 줄 작업 묶음(Markdown)을 만든다
     apply  에이전트가 쓴 결과(JSON)를 검사해 번역 DB에 넣는다.
            에이전트가 새로 정한 용어, 인물 정보, 관계도 미확정으로 함께 넣는다
-    check  번역 DB에 든 번역과 용어표를 다시 검사한다
+    check  번역 DB에 든 번역과 용어표를 다시 검사하고, 줄의 상태(flagged)를 결과에 맞춘다
+    accept 검사에 걸렸지만 번역이 옳은 줄을 받아들인다
     show   이벤트의 원문과 번역을 나란히 보여 준다
+    export 번역 DB의 내용을 텍스트 파일로 내보낸다 (DB 파일은 git에 올라가지 않는다)
+    import export로 내보낸 파일을 번역 DB에 되돌려 넣는다
 
 예:
     python3 tools/korean/packet.py make --speaker 51 --out /tmp/p1.md
@@ -30,7 +33,7 @@ NOISE = re.compile(
     r"PlayMusic|WalkFromTo|ChangeSubMapPic)\s*\(", re.I)
 TALK = re.compile(r"\b(talk|newtalk)\s*\(", re.I)
 HANJA = re.compile(r"[\u3400-\u9fff\uf900-\ufaff]")
-FULLWIDTH = "．，！？"
+FULLWIDTH = "．，！？＜＞"
 # 음독 글자 수가 원문과 같아야 하는 용어 종류
 NAME_KINDS = ("role", "nick", "item", "magic", "submap")
 
@@ -45,6 +48,42 @@ PROMPT = """무협 게임 대사를 중국어(번체)에서 한국어로 번역�
 규칙을 빠짐없이 지켜 모든 이벤트의 모든 대사를 번역하고, 파일에 적힌 결과 형식(JSON) 그대로 다음 경로에 써라: {result}
 
 다 쓴 뒤 그 JSON이 올바르게 읽히는지, 이벤트마다 순번이 빠짐없이 들어 있는지 직접 확인하라. 보고에는 번역한 줄 수만 한 줄로 적어라. 판단이 어려웠던 점은 보고가 아니라 JSON의 notes에 적어라."""
+
+
+REVIEW_PROMPT = """무협 게임 대사의 한국어 번역을 검수하는 작업이다.
+
+작업 묶음 파일을 읽어라: {packet}
+
+이 파일에 번역 규칙, 인물, 관계, 용어표, 검수할 이벤트(원문과 번역), 검수 지시가 모두 들어 있다. 이 파일만 근거로 삼아라. 다른 파일이나 데이터베이스를 찾아보지 마라.
+
+파일 끝의 검수 지시에 따라 고쳐야 할 줄만 골라 고치고, 거기 적힌 결과 형식(JSON) 그대로 다음 경로에 써라: {result}
+
+다 쓴 뒤 그 JSON이 올바르게 읽히는지 직접 확인하라. 보고에는 고친 줄 수만 한 줄로 적어라."""
+
+REVIEW_GUIDE = """## 검수 지시
+
+위 번역은 여러 번역자가 나누어 옮긴 것이라, 같은 인물의 말투와 호칭이 이벤트마다 다를 수 있다. 다음에 해당하는 줄만 고친다.
+
+1. 같은 화자가 같은 청자에게 하는 말인데 이벤트에 따라 말투(반말, 하게체, 하오체, 해요체, 합쇼체)나 호칭이 다른 줄. 관계 표가 있으면 관계 표에, 없으면 그 쌍의 대사 가운데 다수가 쓰는 쪽에 맞춘다. 줄거리상 관계가 바뀌어 달라진 것(적이 됨, 사제가 됨, 의형제를 맺음)은 고치지 않는다.
+2. 한 줄 안에서 어미가 섞인 줄 (합쇼체 대사에 -요 등).
+3. 원문의 뜻과 다르게 옮긴 줄, 빠뜨리거나 덧붙인 내용이 있는 줄.
+4. 같은 화자가 같은 청자에게 하는 같은 원문인데 번역이 다른 줄.
+5. 이름이나 용어 표기가 용어표와 다른 줄.
+
+문체를 다듬으려고 고치지 않는다. 틀리지 않은 줄은 그대로 둔다. 고친 번역도 위의 번역 규칙을 모두 지켜야 한다.
+
+결과는 다음 형식의 JSON이다. 위의 결과 형식 대신 이것을 쓴다.
+
+```json
+{
+  "lines": {"12": {"3": "고친 번역문"}},
+  "notes": ["12-3: 다른 이벤트에서는 합쇼체인데 여기만 해요체라 합쇼체로 맞췄다."]
+}
+```
+
+- `lines`: 고친 줄만 넣는다. 바깥 키는 이벤트 번호, 안쪽 키는 순번이다. 고칠 줄이 없으면 빈 객체로 둔다.
+- `notes`: 고친 줄마다 `이벤트-순번: 고친 이유`를 한 줄씩 적는다.
+"""
 
 
 def connect(path):
@@ -117,31 +156,52 @@ def line_problems(src, ko, terms):
 
 # ---------------------------------------------------------------- make
 
-def pick_events(conn, speaker, max_lines):
-    """번역할 이벤트를 고른다. 화자를 주지 않으면 남은 대사가 가장 많은 인물을 고른다."""
-    if speaker is None:
-        row = conn.execute(
-            "SELECT head_id FROM lines WHERE ko IS NULL AND head_id > 0 "
-            "AND (style IS NULL OR style NOT IN (2, 3)) "
-            "GROUP BY head_id ORDER BY COUNT(*) DESC, head_id LIMIT 1").fetchone()
-        speaker = row[0] if row else None
-    if speaker is None:
-        # 주인공과 해설만 남은 경우
-        candidates = conn.execute(
-            "SELECT event_id, line_count FROM events WHERE event_id IN "
-            "(SELECT event_id FROM lines WHERE ko IS NULL) ORDER BY event_id")
-    else:
-        candidates = conn.execute(
-            "SELECT event_id, line_count FROM events WHERE event_id IN "
-            "(SELECT event_id FROM lines WHERE head_id = ?) AND event_id IN "
-            "(SELECT event_id FROM lines WHERE ko IS NULL) ORDER BY event_id", (speaker,))
-    chosen, total = [], 0
-    for event_id, count in candidates:
-        if chosen and total + count > max_lines:
+def pick_events(conn, speaker, max_lines, exclude):
+    """번역할 이벤트를 고른다.
+
+    화자를 주면 그 인물의 이벤트만 고른다. 주지 않으면 남은 대사가 가장 많은 인물부터
+    차례로, 상한에 닿을 때까지 여러 인물의 이벤트를 채운다. 같은 인물의 이벤트는 한 묶음에
+    모이고, 대사가 적은 인물들은 한 묶음에 함께 들어간다.
+    돌려주는 값은 (이벤트 목록, 첫 번째로 고른 인물)이다.
+    """
+    chosen, total, lead = [], 0, None
+    only = speaker
+    while True:
+        skip = sorted(set(exclude) | set(chosen))
+        marks = placeholders(skip)
+        head = only
+        if head is None:
+            row = conn.execute(
+                f"SELECT head_id FROM lines WHERE ko IS NULL AND head_id > 0 "
+                f"AND (style IS NULL OR style NOT IN (2, 3)) AND event_id NOT IN ({marks}) "
+                f"GROUP BY head_id ORDER BY COUNT(*) DESC, head_id LIMIT 1", skip).fetchone()
+            head = row[0] if row else None
+        if head is None:
+            # 주인공과 해설만 남은 경우
+            candidates = conn.execute(
+                f"SELECT event_id, line_count FROM events WHERE event_id NOT IN ({marks}) "
+                f"AND event_id IN (SELECT event_id FROM lines WHERE ko IS NULL) "
+                f"ORDER BY event_id", skip).fetchall()
+        else:
+            candidates = conn.execute(
+                f"SELECT event_id, line_count FROM events WHERE event_id NOT IN ({marks}) "
+                f"AND event_id IN (SELECT event_id FROM lines WHERE head_id = ?) "
+                f"AND event_id IN (SELECT event_id FROM lines WHERE ko IS NULL) "
+                f"ORDER BY event_id", skip + [head]).fetchall()
+        if not candidates:
             break
-        chosen.append(event_id)
-        total += count
-    return chosen, speaker
+        if lead is None:
+            lead = head
+        full = False
+        for event_id, count in candidates:
+            if chosen and total + count > max_lines:
+                full = True
+                break
+            chosen.append(event_id)
+            total += count
+        if full or only is not None or head is None:
+            break
+    return sorted(chosen), lead
 
 
 def outline(body, rows, labels):
@@ -149,9 +209,11 @@ def outline(body, rows, labels):
     out = []
     for number, text in enumerate(body.split("\n"), 1):
         if number in rows:
-            seq, head, style, src = rows[number]
+            seq, head, style, src, ko = rows[number]
             indent = re.match(r"\s*", text).group(0)
             out.append(f"{indent}[{seq}] {label(labels, head, style)}: {src}")
+            if ko is not None:
+                out.append(f"{indent}    → {ko}")
         elif not text.strip() or TALK.search(text) or NOISE.match(text):
             continue
         else:
@@ -170,16 +232,19 @@ def cmd_make(args):
             sys.exit(f"번역 DB에 없는 이벤트: {missing}")
         speaker = None
     else:
-        events, speaker = pick_events(conn, args.speaker, args.max_lines)
+        exclude = parse_events(args.exclude) if args.exclude else []
+        events, speaker = pick_events(conn, args.speaker, args.max_lines, exclude)
         if not events:
             sys.exit("번역할 이벤트가 남아 있지 않다")
 
     marks = placeholders(events)
     labels = speaker_labels(conn)
     lines = conn.execute(
-        f"SELECT event_id, seq, line_no, head_id, style, src FROM lines "
+        f"SELECT event_id, seq, line_no, head_id, style, src, ko FROM lines "
         f"WHERE event_id IN ({marks}) ORDER BY event_id, seq", events).fetchall()
-    heads = sorted({head for _, _, _, head, style, _ in lines
+    if not args.review:
+        lines = [line[:6] + (None,) for line in lines]
+    heads = sorted({head for _, _, _, head, style, _, _ in lines
                     if head is not None and head >= 0 and style not in (2, 3)})
     source = "\n".join(line[5] for line in lines)
 
@@ -215,7 +280,7 @@ def cmd_make(args):
     seen = set()
     reference = {}
     for head in heads:
-        if head == 0:
+        if head == 0 or args.review:
             continue
         for event_id, seq, speaker_head, style, src, ko in conn.execute(
                 f"SELECT event_id, seq, head_id, style, src, ko FROM lines "
@@ -232,29 +297,38 @@ def cmd_make(args):
         out.append("")
     if not reference:
         out += ["(아직 없다)", ""]
+    if args.review:
+        del out[out.index("## 참고 번역"):]
 
-    out += ["## 번역할 이벤트", "",
-            "각 대사는 `[순번] 화자: 원문` 형태다. 대사가 아닌 줄은 장면 흐름을 보여 주는 스크립트 원문이다.", ""]
+    out += ["## 검수할 이벤트" if args.review else "## 번역할 이벤트", "",
+            "각 대사는 `[순번] 화자: 원문` 형태다. 대사가 아닌 줄은 장면 흐름을 보여 주는 스크립트 원문이다."
+            + (" 대사 아래의 `→` 줄이 지금의 번역이다." if args.review else ""), ""]
     bodies = dict(conn.execute(f"SELECT event_id, body FROM scripts WHERE event_id IN ({marks})", events))
     for event_id in events:
-        rows = {line_no: (seq, head, style, src)
-                for ev, seq, line_no, head, style, src in lines if ev == event_id}
+        rows = {line_no: (seq, head, style, src, ko)
+                for ev, seq, line_no, head, style, src, ko in lines if ev == event_id}
         out += [f"### 이벤트 {event_id}", "", "```"]
         if event_id in bodies:
             out += outline(bodies[event_id], rows, labels)
         else:
-            out += [f"[{seq}] {label(labels, head, style)}: {src}" for seq, head, style, src in rows.values()]
+            for seq, head, style, src, ko in rows.values():
+                out.append(f"[{seq}] {label(labels, head, style)}: {src}")
+                if ko is not None:
+                    out.append(f"    → {ko}")
         out += ["```", ""]
+    if args.review:
+        out += [REVIEW_GUIDE]
 
     args.out.write_text("\n".join(out), encoding="utf-8")
     result = args.out.with_suffix(".json")
-    who = f", 기준 인물: {label(labels, speaker, None)}" if speaker is not None else ""
+    who = f", 첫 인물: {label(labels, speaker, None)}" if speaker is not None else ""
     print(f"이벤트 {len(events)}개, 대사 {len(lines)}줄{who}", file=sys.stderr)
     print(f"이벤트 번호: {','.join(map(str, events))}", file=sys.stderr)
     print(f"작업 묶음: {args.out}", file=sys.stderr)
     print(f"결과를 쓸 곳: {result}", file=sys.stderr)
     print("--- 에이전트 지시문 ---", file=sys.stderr)
-    print(PROMPT.format(packet=args.out.resolve(), result=result.resolve()))
+    prompt = REVIEW_PROMPT if args.review else PROMPT
+    print(prompt.format(packet=args.out.resolve(), result=result.resolve()))
 
 
 # ---------------------------------------------------------------- apply
@@ -263,7 +337,7 @@ def cmd_apply(args):
     conn = connect(args.db)
     data = json.loads(args.result.read_text(encoding="utf-8"))
     lines = data.get("lines") if isinstance(data, dict) else None
-    if not isinstance(lines, dict) or not lines:
+    if not isinstance(lines, dict):
         sys.exit("결과 형식이 틀렸다: 맨 위에 lines 객체가 있어야 한다")
 
     # 구조 검사. 하나라도 틀리면 아무것도 쓰지 않는다.
@@ -287,7 +361,7 @@ def cmd_apply(args):
                 errors.append(f"이벤트 {event_id}-{seq_key}: 번역이 문자열이 아님")
             else:
                 got[int(seq_key)] = text
-        missing = sorted(set(source) - set(got))
+        missing = [] if args.partial else sorted(set(source) - set(got))
         if missing:
             errors.append(f"이벤트 {event_id}: 빠진 순번 {missing}")
         wanted[event_id] = (source, got)
@@ -303,7 +377,7 @@ def cmd_apply(args):
         for event_id, (source, got) in sorted(wanted.items()):
             for seq, text in sorted(got.items()):
                 src, old = source[seq]
-                if old is not None and not args.force:
+                if old is not None and not (args.force or args.partial):
                     kept += 1
                     continue
                 problems = line_problems(src, text, terms)
@@ -333,8 +407,9 @@ def cmd_apply(args):
             src, ko = src.strip(), ko.strip()
             existing = conn.execute("SELECT kind, ko FROM glossary WHERE src = ?", (src,)).fetchall()
             if not existing:
-                conn.execute("INSERT INTO glossary (kind, src, ko, note) VALUES ('term', ?, ?, '에이전트 제안')",
-                             (src, ko))
+                kind = term.get("kind") if term.get("kind") in NAME_KINDS else "term"
+                conn.execute("INSERT INTO glossary (kind, src, ko, note) VALUES (?, ?, ?, ?)",
+                             (kind, src, ko, term.get("note") or "에이전트 제안"))
                 added += 1
             elif all(old is None for _, old in existing):
                 conn.execute("UPDATE glossary SET ko = ?, note = '에이전트 제안' WHERE src = ? AND ko IS NULL",
@@ -377,7 +452,15 @@ def cmd_apply(args):
     print(f"용어표에 제안 {added}개 추가, 인물 정보 {filled}칸 채움, 관계 {related}쌍 추가")
     for conflict in conflicts:
         print("  용어 충돌: " + conflict)
+    # 에이전트 메모. '이벤트-순번: 내용' 꼴이면 그 줄의 note에 남긴다. 규칙 위반 기록은 덮어쓰지 않는다.
     notes = [note for note in data.get("notes") or [] if isinstance(note, str)]
+    with conn:
+        for note in notes:
+            match = re.match(r"\s*(\d+)-(\d+)\s*:\s*(.+)", note, re.S)
+            if match:
+                conn.execute(
+                    "UPDATE lines SET note = ? WHERE event_id = ? AND seq = ? AND status != 'flagged'",
+                    (match.group(3).strip(), int(match.group(1)), int(match.group(2))))
     if notes:
         print("에이전트 메모:")
         for note in notes:
@@ -391,12 +474,26 @@ def cmd_check(args):
     conn = connect(args.db)
     terms = glossary(conn)
     found = 0
-    for event_id, seq, src, ko in conn.execute(
-            "SELECT event_id, seq, src, ko FROM lines WHERE ko IS NOT NULL ORDER BY event_id, seq"):
+    cleared = 0
+    for event_id, seq, src, ko, status in conn.execute(
+            "SELECT event_id, seq, src, ko, status FROM lines WHERE ko IS NOT NULL ORDER BY event_id, seq"):
         problems = line_problems(src, ko, terms)
+        if status == "reviewed":
+            # 사람이 보고 받아들인 줄은 용어 표기가 달라도 넘어간다. 금지 문자와 한자는 그대로 검사한다.
+            problems = [problem for problem in problems if not problem.startswith("용어 ")]
         if problems:
             found += 1
             print(f"{event_id}-{seq}: " + "; ".join(problems))
+            if status != "reviewed":
+                conn.execute("UPDATE lines SET status = 'flagged', note = ? WHERE event_id = ? AND seq = ?",
+                             ("; ".join(problems), event_id, seq))
+        elif status == "flagged":
+            conn.execute("UPDATE lines SET status = 'translated', note = NULL WHERE event_id = ? AND seq = ?",
+                         (event_id, seq))
+            cleared += 1
+    conn.commit()
+    if cleared:
+        print(f"문제가 풀린 줄 {cleared}개를 translated로 되돌렸다")
     for kind, src, ko in terms:
         if kind in NAME_KINDS and (len(ko) != len(src) or " " in ko):
             found += 1
@@ -405,6 +502,24 @@ def cmd_check(args):
         "SELECT SUM(ko IS NOT NULL), COUNT(*) FROM lines").fetchone()
     print(f"번역된 대사 {done or 0}/{total}줄, 문제 {found}건")
     return 1 if found else 0
+
+
+def cmd_accept(args):
+    """검사에 걸렸지만 번역이 옳은 줄을 받아들인다 (status = reviewed).
+
+    용어 검사는 원문에 그 글자가 들어 있는지만 본다. 三十四任教主의 任教主, 스님을 부르는 師父처럼
+    용어표의 뜻과 다르게 쓰인 곳은 사람이 보고 받아들여야 한다.
+    """
+    conn = connect(args.db)
+    done = 0
+    with conn:
+        for item in args.lines.split(","):
+            event_id, seq = (int(part) for part in item.strip().split("-"))
+            done += conn.execute(
+                "UPDATE lines SET status = 'reviewed', note = ? WHERE event_id = ? AND seq = ? AND ko IS NOT NULL",
+                (args.note, event_id, seq)).rowcount
+    print(f"{done}줄을 reviewed로 바꿨다")
+    return 0
 
 
 def cmd_show(args):
@@ -421,6 +536,81 @@ def cmd_show(args):
     return 0
 
 
+# 내보내는 파일과 그 내용. 한 줄에 JSON 객체 하나라서 git에서 줄 단위로 비교할 수 있다.
+EXPORTS = {
+    "lines.jsonl": ("SELECT event_id, seq, head_id, style, src, ko, status, note FROM lines "
+                    "ORDER BY event_id, seq"),
+    "characters.jsonl": ("SELECT head_id, name_src, name_ko, gender, profile, speech, note FROM characters "
+                         "ORDER BY head_id"),
+    "relations.jsonl": ("SELECT speaker_head, listener_head, event_id, address, speech, note, confirmed "
+                        "FROM relations ORDER BY speaker_head, listener_head, event_id"),
+    "glossary.jsonl": "SELECT kind, src, ko, note, confirmed FROM glossary ORDER BY kind, src",
+}
+
+
+def cmd_export(args):
+    """번역 DB의 내용을 텍스트 파일로 내보낸다. DB 파일은 git에 올라가지 않기 때문이다."""
+    conn = connect(args.db)
+    conn.row_factory = sqlite3.Row
+    args.dir.mkdir(parents=True, exist_ok=True)
+    for name, query in EXPORTS.items():
+        rows = conn.execute(query).fetchall()
+        with open(args.dir / name, "w", encoding="utf-8", newline="\n") as out:
+            for row in rows:
+                out.write(json.dumps(dict(row), ensure_ascii=False) + "\n")
+        print(f"{name}: {len(rows)}행")
+    return 0
+
+
+def read_jsonl(path):
+    if not path.exists():
+        return []
+    with open(path, encoding="utf-8") as source:
+        return [json.loads(line) for line in source if line.strip()]
+
+
+def cmd_import(args):
+    """export로 내보낸 파일을 번역 DB에 되돌려 넣는다.
+
+    extract.py로 대사를 먼저 넣은 DB에 쓴다. 원문이 같은 줄에만 번역을 넣고,
+    이미 있는 번역, 인물 정보, 관계, 용어는 덮어쓰지 않는다.
+    """
+    conn = connect(args.db)
+    filled = changed = 0
+    with conn:
+        for row in read_jsonl(args.dir / "lines.jsonl"):
+            if not row.get("ko"):
+                continue
+            current = conn.execute("SELECT src, ko FROM lines WHERE event_id = ? AND seq = ?",
+                                   (row["event_id"], row["seq"])).fetchone()
+            if current is None or current[0] != row["src"]:
+                changed += 1
+                continue
+            if current[1]:
+                continue
+            conn.execute("UPDATE lines SET ko = ?, status = ?, note = ? WHERE event_id = ? AND seq = ?",
+                         (row["ko"], row["status"], row["note"], row["event_id"], row["seq"]))
+            filled += 1
+        conn.execute("UPDATE events SET status = 'translated' WHERE status = 'pending' AND event_id NOT IN "
+                     "(SELECT event_id FROM lines WHERE ko IS NULL)")
+        for row in read_jsonl(args.dir / "characters.jsonl"):
+            for column in ("name_src", "name_ko", "gender", "profile", "speech", "note"):
+                if row.get(column):
+                    conn.execute(f"UPDATE characters SET {column} = ? WHERE head_id = ? AND {column} IS NULL",
+                                 (row[column], row["head_id"]))
+        for row in read_jsonl(args.dir / "relations.jsonl"):
+            conn.execute(
+                "INSERT OR IGNORE INTO relations (speaker_head, listener_head, event_id, address, speech, note, "
+                "confirmed) VALUES (?, ?, ?, ?, ?, ?, ?)",
+                (row["speaker_head"], row["listener_head"], row["event_id"], row["address"], row["speech"],
+                 row["note"], row["confirmed"]))
+        for row in read_jsonl(args.dir / "glossary.jsonl"):
+            conn.execute("INSERT OR IGNORE INTO glossary (kind, src, ko, note, confirmed) VALUES (?, ?, ?, ?, ?)",
+                         (row["kind"], row["src"], row["ko"], row["note"], row["confirmed"]))
+    print(f"번역 {filled}줄을 넣었다. 원문이 달라졌거나 없어져서 건너뛴 줄 {changed}줄")
+    return 0
+
+
 def main():
     parser = argparse.ArgumentParser(description="번역 작업 묶음을 만들고, 결과를 넣고, 검사한다.")
     parser.add_argument("--db", type=Path, default=DEFAULT_DB, help=f"번역 DB 경로 (기본: {DEFAULT_DB})")
@@ -430,20 +620,38 @@ def main():
     make.add_argument("--events", help="이벤트 번호 (예: 1,2,5-10). 주지 않으면 번역이 남은 이벤트에서 고른다")
     make.add_argument("--speaker", type=int, help="이 초상화 번호의 인물이 나오는 이벤트를 고른다")
     make.add_argument("--max-lines", type=int, default=60, help="자동으로 고를 때의 대사 수 상한 (기본: 60)")
+    make.add_argument("--exclude", help="자동으로 고를 때 뺄 이벤트 번호. 다른 에이전트가 번역 중인 이벤트를 준다")
+    make.add_argument("--review", action="store_true",
+                      help="번역이 아니라 검수용 묶음을 만든다. --events와 함께 쓰고, 결과는 apply --partial로 넣는다")
     make.add_argument("--out", type=Path, required=True, help="작업 묶음을 쓸 경로 (.md)")
     make.set_defaults(run=cmd_make)
 
     apply = commands.add_parser("apply", help="번역 결과를 번역 DB에 넣는다")
     apply.add_argument("result", type=Path, help="에이전트가 쓴 결과 JSON")
     apply.add_argument("--force", action="store_true", help="이미 있는 번역을 덮어쓴다")
+    apply.add_argument("--partial", action="store_true",
+                       help="검수에서 고친 줄만 넣는다. 순번이 빠져도 되고, 준 줄은 덮어쓴다")
     apply.set_defaults(run=cmd_apply)
 
     check = commands.add_parser("check", help="번역과 용어표를 다시 검사한다")
     check.set_defaults(run=cmd_check)
 
+    accept = commands.add_parser("accept", help="검사에 걸렸지만 번역이 옳은 줄을 받아들인다")
+    accept.add_argument("lines", help="이벤트-순번 목록 (예: 498-2,498-4)")
+    accept.add_argument("--note", required=True, help="받아들이는 이유")
+    accept.set_defaults(run=cmd_accept)
+
     show = commands.add_parser("show", help="원문과 번역을 나란히 보여 준다")
     show.add_argument("events", help="이벤트 번호 (예: 1,2,5-10)")
     show.set_defaults(run=cmd_show)
+
+    export = commands.add_parser("export", help="번역 DB의 내용을 텍스트 파일로 내보낸다")
+    export.add_argument("--dir", type=Path, required=True, help="내보낼 폴더 (예: tools/korean/data/original)")
+    export.set_defaults(run=cmd_export)
+
+    restore = commands.add_parser("import", help="export로 내보낸 파일을 번역 DB에 되돌려 넣는다")
+    restore.add_argument("--dir", type=Path, required=True, help="export로 내보낸 폴더")
+    restore.set_defaults(run=cmd_import)
 
     args = parser.parse_args()
     return args.run(args)

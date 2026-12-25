@@ -1,0 +1,718 @@
+{"kind": "item", "src": "七心海棠", "ko": "칠심해당", "note": null, "confirmed": 0}
+{"kind": "magic", "src": "左右互搏之術", "ko": "좌우호박지술", "note": null, "confirmed": 0}
+{"kind": "magic", "src": "胡家刀法", "ko": "호가도법", "note": null, "confirmed": 0}
+{"kind": "magic", "src": "胡氏刀譜", "ko": "호씨도보", "note": null, "confirmed": 0}
+{"kind": "nick", "src": "老頑童", "ko": "노완동", "note": null, "confirmed": 0}
+{"kind": "nick", "src": "雪山飛狐", "ko": "설산비호", "note": null, "confirmed": 0}
+{"kind": "role", "src": "一燈", "ko": "일등", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "丁典", "ko": "정전", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "丁春秋", "ko": "정춘추", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "丹青生", "ko": "단청생", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "五嶽", "ko": "오악", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "五毒教", "ko": "오독교", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "令狐沖", "ko": "영호충", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "任我行", "ko": "임아행", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "何太沖", "ko": "하태충", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "何鐵手", "ko": "하철수", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "余滄海", "ko": "여창해", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "劉正風", "ko": "유정풍", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "南海鱷神", "ko": "남해악신", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "南賢", "ko": "남현", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "周伯通", "ko": "주백통", "note": null, "confirmed": 0}
+{"kind": "role", "src": "喬峰", "ko": "교봉", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "天門", "ko": "천문", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "定閒", "ko": "정한", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "小龍女", "ko": "소용녀", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "岳不群", "ko": "악불군", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "岳老三", "ko": "악노삼", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "左冷禪", "ko": "좌냉선", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "平一指", "ko": "평일지", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "平四", "ko": "평사", "note": null, "confirmed": 0}
+{"kind": "role", "src": "張三丰", "ko": "장삼봉", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "張無忌", "ko": "장무기", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "張翠山", "ko": "장취산", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "慕容", "ko": "모용", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "慕容博", "ko": "모용박", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "慕容復", "ko": "모용복", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "成崑", "ko": "성곤", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "戚長發", "ko": "척장발", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "東方不敗", "ko": "동방불패", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "林平之", "ko": "임평지", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "林震南", "ko": "임진남", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "楊逍", "ko": "양소", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "楊過", "ko": "양과", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "歐陽克", "ko": "구양극", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "歐陽鋒", "ko": "구양봉", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "段譽", "ko": "단예", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "滅絕", "ko": "멸절", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "狄雲", "ko": "적운", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "獨孤求敗", "ko": "독고구패", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "玄慈", "ko": "현자", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "王語嫣", "ko": "왕어언", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "王重陽", "ko": "왕중양", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "王難姑", "ko": "왕난고", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "瑛姑", "ko": "영고", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "田伯光", "ko": "전백광", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "田歸農", "ko": "전귀농", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "石破天", "ko": "석파천", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "神龍教", "ko": "신룡교", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "福威鏢局", "ko": "복위표국", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "禿筆翁", "ko": "독필옹", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "程英", "ko": "정영", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "程靈素", "ko": "정영소", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "胡一刀", "ko": "호일도", "note": null, "confirmed": 0}
+{"kind": "role", "src": "胡斐", "ko": "호비", "note": null, "confirmed": 0}
+{"kind": "role", "src": "胡青牛", "ko": "호청우", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "苗人鳳", "ko": "묘인봉", "note": null, "confirmed": 0}
+{"kind": "role", "src": "莫大", "ko": "막대", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "萬震山", "ko": "만진산", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "葉二娘", "ko": "엽이랑", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "薛慕華", "ko": "설모화", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "薛神醫", "ko": "설신의", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "藍鳳凰", "ko": "남봉황", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "蘇星河", "ko": "소성하", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "言達平", "ko": "언달평", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "謝煙客", "ko": "사연객", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "謝遜", "ko": "사손", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "郭靖", "ko": "곽정", "note": null, "confirmed": 0}
+{"kind": "role", "src": "金蛇", "ko": "금사", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "金蛇郎君", "ko": "금사랑군", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "金輪法王", "ko": "금륜법왕", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "鐵掌幫", "ko": "철장방", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "閰基", "ko": "염기", "note": null, "confirmed": 0}
+{"kind": "role", "src": "閻基", "ko": "염기", "note": null, "confirmed": 0}
+{"kind": "role", "src": "阿紫", "ko": "아자", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "陳家洛", "ko": "진가락", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "雪山派", "ko": "설산파", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "雲中鶴", "ko": "운중학", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "霍青桐", "ko": "곽청동", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "青城派", "ko": "청성파", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "韋一笑", "ko": "위일소", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "韋小寶", "ko": "위소보", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "風清揚", "ko": "풍청양", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "黃蓉", "ko": "황용", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "黃藥師", "ko": "황약사", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "role", "src": "黑白子", "ko": "흑백자", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "submap", "src": "恆山", "ko": "항산", "note": null, "confirmed": 0}
+{"kind": "submap", "src": "桃花島", "ko": "도화도", "note": null, "confirmed": 0}
+{"kind": "submap", "src": "江南", "ko": "강남", "note": null, "confirmed": 0}
+{"kind": "submap", "src": "滄州", "ko": "창주", "note": null, "confirmed": 0}
+{"kind": "submap", "src": "見性峰", "ko": "견성봉", "note": null, "confirmed": 0}
+{"kind": "submap", "src": "遼東", "ko": "요동", "note": null, "confirmed": 0}
+{"kind": "submap", "src": "關外", "ko": "관외", "note": null, "confirmed": 0}
+{"kind": "term", "src": "一山惡", "ko": "일산악", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "一統江湖", "ko": "일통강호", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "一黑二黃三花四白", "ko": "일흑이황삼화사백", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "七傷拳", "ko": "칠상권", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "七寶指環", "ko": "칠보지환", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "三師兄", "ko": "삼사형", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "三絕", "ko": "삼절", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "三聖坳", "ko": "삼성요", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "三莊主", "ko": "삼장주", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "上乘武功", "ko": "상승 무공", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "丐幫", "ko": "개방", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "世外桃源", "ko": "세외도원", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "世家", "ko": "세가", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "世系譜表", "ko": "세계보표", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "中原", "ko": "중원", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "中土", "ko": "중토", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "中注穴", "ko": "중주혈", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "九陰真經", "ko": "구음진경", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "九陽神功", "ko": "구양신공", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "二午寺", "ko": "이오사", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "二師哥", "ko": "이사형", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "二莊主", "ko": "이장주", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "于人豪", "ko": "우인호", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "五大派", "ko": "오대파", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "五姑", "ko": "오고", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "五岳三川", "ko": "오악삼천", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "五嶽劍派", "ko": "오악검파", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "五嶽同盟大會", "ko": "오악동맹대회", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "五嶽派", "ko": "오악파", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "五散人", "ko": "오산인", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "五毒教主", "ko": "오독교주", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "五行八卦", "ko": "오행팔괘", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "五行奇門", "ko": "오행기문", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "五里穴", "ko": "오리혈", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "亞瑟王", "ko": "아서왕", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "仁義英明", "ko": "인의영명", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "仙果", "ko": "선과", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "仙術", "ko": "선술", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "令牌", "ko": "영패", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "以彼之道，還施彼身", "ko": "이피지도, 환시피신", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "任教主", "ko": "임 교주", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "任老怪", "ko": "임노괴", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "住持", "ko": "주지", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "何足道", "ko": "하족도", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "佛戒", "ko": "불계", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "佛門", "ko": "불문", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "併派", "ko": "합병", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "侯人英", "ko": "후인영", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "侯人雄", "ko": "후인웅", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "侯監集", "ko": "후감집", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "俗家子弟", "ko": "속가제자", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "俠之大者", "ko": "협지대자", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "俠客島", "ko": "협객도", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "俠客神功", "ko": "협객신공", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "俠客行", "ko": "협객행", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "倚天劍", "ko": "의천검", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "倚天屠龍記", "ko": "의천도룡기", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "偽君子", "ko": "위군자", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "傳國玉璽", "ko": "전국옥새", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "光明左使", "ko": "광명좌사", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "光明左右使", "ko": "광명좌우사", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "光明聖火陣", "ko": "광명성화진", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "光明頂", "ko": "광명정", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "內傷", "ko": "내상", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "內力", "ko": "내력", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "內功", "ko": "내공", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "內息", "ko": "내식", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "全真", "ko": "전진", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "全真教", "ko": "전진교", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "公孫", "ko": "공손", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "六合丁氏", "ko": "육합 정씨", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "六合大陣", "ko": "육합대진", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "六大派", "ko": "육대파", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "六大門派", "ko": "육대문파", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "六脈神劍", "ko": "육맥신검", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "冥海", "ko": "명해", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "冰火島", "ko": "빙화도", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "冰蠶", "ko": "빙잠", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "冷月寶刀", "ko": "냉월보도", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "凌波微步", "ko": "능파미보", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "凌霄城", "ko": "능소성", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "刀法", "ko": "도법", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "刀譜", "ko": "도보", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "分舵", "ko": "분타", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "副教主", "ko": "부교주", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "劉三爺", "ko": "유 삼야", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "劉仲甫", "ko": "유중보", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "劉貴妃", "ko": "유귀비", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "劍宗", "ko": "검종", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "劍意", "ko": "검의", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "劍法", "ko": "검법", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "劍聖", "ko": "검성", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "劍譜", "ko": "검보", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "劍魔", "ko": "검마", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "北丐", "ko": "북개", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "北丑", "ko": "북추", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "北冥神功", "ko": "북명신공", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "北喬峰", "ko": "북교봉", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "北宋", "ko": "북송", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "北嶽", "ko": "북악", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "十四天書", "ko": "십사천서", "note": null, "confirmed": 0}
+{"kind": "term", "src": "十大高手", "ko": "십대고수", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "千年冰蠶", "ko": "천년빙잠", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "千秋萬載", "ko": "천추만재", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "南嶽", "ko": "남악", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "南帝", "ko": "남제", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "南慕容", "ko": "남모용", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "南海", "ko": "남해", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "南海神尼", "ko": "남해신니", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "南賢北丑", "ko": "남현북추", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "厚顏功", "ko": "후안공", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "口訣", "ko": "구결", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "古墓", "ko": "고묘", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "古墓派", "ko": "고묘파", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "可蘭經", "ko": "가란경", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "台灣", "ko": "대만", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "右使", "ko": "우사", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "同門", "ko": "동문", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "名門正派", "ko": "명문정파", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "向陽巷", "ko": "향양항", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "君子劍", "ko": "군자검", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "吳鉤", "ko": "오구", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "吸星大法", "ko": "흡성대법", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "周星星", "ko": "주성성", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "唐太宗", "ko": "당태종", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "唐文亮", "ko": "당문량", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "唐詩三百首", "ko": "당시삼백수", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "喬婆婆", "ko": "교파파", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "嘔血棋譜", "ko": "구혈기보", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "嘔血譜", "ko": "구혈보", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "四十二章經", "ko": "사십이장경", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "四大天王", "ko": "사대천왕", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "四大惡人", "ko": "사대악인", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "四大護法", "ko": "사대호법", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "四川", "ko": "사천", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "四張機", "ko": "사장기", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "四莊主", "ko": "사장주", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "回教", "ko": "회교", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "回族", "ko": "회족", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "國手", "ko": "국수", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "圖譜", "ko": "도보", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "堂主", "ko": "당주", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "塞北", "ko": "새북", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "大俠", "ko": "대협", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "大宗匠", "ko": "대종장", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "大宗師", "ko": "대종사", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "大嵩陽手", "ko": "대숭양수", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "大師", "ko": "대사", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "大師哥", "ko": "대사형", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "大燕", "ko": "대연", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "大燕國", "ko": "대연국", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "大燕皇帝世系譜表", "ko": "대연황제세계보표", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "大理", "ko": "대리", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "大羅金仙", "ko": "대라금선", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "大莊主", "ko": "대장주", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "大蟠桃", "ko": "대반도", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "大補帖", "ko": "대보첩", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "大輪寺", "ko": "대륜사", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "天寧寺", "ko": "천녕사", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "天書", "ko": "천서", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "天眼", "ko": "천안", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "天竺", "ko": "천축", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "天龍八部", "ko": "천룡팔부", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "太師叔", "ko": "태사숙", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "太師父", "ko": "태사부", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "太極拳", "ko": "태극권", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "太玄神功", "ko": "태현신공", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "太玄經", "ko": "태현경", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "太赫穴", "ko": "태혁혈", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "奇淫合歡散", "ko": "기음합환산", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "奇緣", "ko": "기연", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "奇門五行", "ko": "기문오행", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "契丹", "ko": "거란", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "女俠", "ko": "여협", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "妹登風", "ko": "매등풍", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "姑蘇", "ko": "고소", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "孔八拉", "ko": "공팔랍", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "孤山", "ko": "고산", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "客棧", "ko": "객잔", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "寒毒", "ko": "한독", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "射鵰英雄傳", "ko": "사조영웅전", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "小二哥", "ko": "점소이", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "小僧", "ko": "소승", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "小六子", "ko": "소륙자", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "小寶", "ko": "소보", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "小師妹", "ko": "소사매", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "小無相功", "ko": "소무상공", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "小黃", "ko": "소황", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "少主", "ko": "소주", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "少俠", "ko": "소협", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "少林", "ko": "소림", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "少林寺", "ko": "소림사", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "少林派", "ko": "소림파", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "少莊主", "ko": "소장주", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "屠龍刀", "ko": "도룡도", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "屠龍寶刀", "ko": "도룡보도", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "岳老二", "ko": "악노이", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "峨嵋", "ko": "아미", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "峨嵋山", "ko": "아미산", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "峨嵋派", "ko": "아미파", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "島主", "ko": "도주", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "崆峒", "ko": "공동", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "崆峒山", "ko": "공동산", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "崆峒派", "ko": "공동파", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "崑崙", "ko": "곤륜", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "崑崙三聖", "ko": "곤륜삼성", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "崑崙仙境", "ko": "곤륜선경", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "崑崙山", "ko": "곤륜산", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "崑崙山脈", "ko": "곤륜산맥", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "崑崙派", "ko": "곤륜파", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "嵩山", "ko": "숭산", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "嵩山大會", "ko": "숭산대회", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "嵩山派", "ko": "숭산파", "note": null, "confirmed": 0}
+{"kind": "term", "src": "嶺南", "ko": "영남", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "左使", "ko": "좌사", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "左右光明使者", "ko": "좌우광명사자", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "巨骨穴", "ko": "거골혈", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "布袋戲", "ko": "포대희", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "師傅", "ko": "사부", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "師兄", "ko": "사형", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "師叔", "ko": "사숙", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "師哥", "ko": "사형", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "師太", "ko": "사태", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "師妹", "ko": "사매", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "師娘", "ko": "사모", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "師弟", "ko": "사제", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "師母", "ko": "사모", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "師父", "ko": "사부", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "師祖", "ko": "사조", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "幫主", "ko": "방주", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "店小二", "ko": "점소이", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "府尹", "ko": "부윤", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "廣陵散", "ko": "광릉산", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "張三", "ko": "장삼", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "張旭", "ko": "장욱", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "張真人", "ko": "장 진인", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "往生經文", "ko": "왕생경문", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "心法", "ko": "심법", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "思過崖", "ko": "사과애", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "恆山派", "ko": "항산파", "note": null, "confirmed": 0}
+{"kind": "term", "src": "恩怨", "ko": "은원", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "悅來客棧", "ko": "열래객잔", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "悲酥清風", "ko": "비소청풍", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "情花", "ko": "정화", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "慕華", "ko": "모화", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "我愛一條材", "ko": "아애일조재", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "手太陰肺經", "ko": "수태음폐경", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "打狗陣", "ko": "타구진", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "打狗陣法", "ko": "타구진법", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "打遍天下無敵手", "ko": "타편천하무적수", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "招式", "ko": "초식", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "拳勁", "ko": "권경", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "拳法", "ko": "권법", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "掌法", "ko": "장법", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "掌門", "ko": "장문인", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "掌門人", "ko": "장문인", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "摩天崖", "ko": "마천애", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "教主", "ko": "교주", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "教眾", "ko": "교도", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "文成武德", "ko": "문성무덕", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "料敵機先", "ko": "요적기선", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "斷腸崖", "ko": "단장애", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "斷腸草", "ko": "단장초", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "斷腸蝕骨腐心草", "ko": "단장식골부심초", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "方丈", "ko": "방장", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "施主", "ko": "시주", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "日月神教", "ko": "일월신교", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "日月魔教", "ko": "일월마교", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "明教", "ko": "명교", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "易經", "ko": "역경", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "星宿", "ko": "성수", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "星宿派", "ko": "성수파", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "星宿老仙", "ko": "성수노선", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "星宿老怪", "ko": "성수노괴", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "時辰", "ko": "시진", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "智慧果", "ko": "지혜과", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "暗器", "ko": "암기", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "曲池穴", "ko": "곡지혈", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "書劍恩仇錄", "ko": "서검은구록", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "有間客棧", "ko": "유간객잔", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "木靈子", "ko": "목령자", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "本幫", "ko": "본방", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "本教", "ko": "본교", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "本派", "ko": "본파", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "本門", "ko": "본문", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "李丑", "ko": "이추", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "李四", "ko": "이사", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "杭州", "ko": "항주", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "東嶽", "ko": "동악", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "東方教主", "ko": "동방 교주", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "東海", "ko": "동해", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "東漢", "ko": "동한", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "東邪", "ko": "동사", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "東靈", "ko": "동령", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "東靈道長", "ko": "동령 도장", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "松風劍譜", "ko": "송풍검보", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "松風觀", "ko": "송풍관", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "林廚子", "ko": "임주자", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "林朝英", "ko": "임조영", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "林遠圖", "ko": "임원도", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "柳宗鎮", "ko": "유종진", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "梅念笙", "ko": "매념생", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "梅莊", "ko": "매장", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "梅莊四友", "ko": "매장사우", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "梨花酒", "ko": "이화주", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "棋局", "ko": "기국", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "棋聖", "ko": "기성", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "棋譜", "ko": "기보", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "楊左使", "ko": "양 좌사", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "業因", "ko": "업인", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "業果", "ko": "업과", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "歐蕾", "ko": "올레이", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "正派", "ko": "정파", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "步步驚魂", "ko": "보보경혼", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "武功", "ko": "무공", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "武學", "ko": "무학", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "武林", "ko": "무림", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "武林大會", "ko": "무림대회", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "武林帖", "ko": "무림첩", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "武林盟主", "ko": "무림맹주", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "武林神杖", "ko": "무림신장", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "武當", "ko": "무당", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "武當山", "ko": "무당산", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "武當派", "ko": "무당파", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "殭屍", "ko": "강시", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "段皇爺", "ko": "단황야", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "段郎", "ko": "단랑", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "殺人名醫", "ko": "살인명의", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "毒仙", "ko": "독선", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "毒手藥王", "ko": "독수약왕", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "毒掌", "ko": "독장", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "毒術", "ko": "독술", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "比劍奪帥", "ko": "비검탈수", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "氣宗", "ko": "기종", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "水晶球", "ko": "수정구", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "江南四友", "ko": "강남사우", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "江湖", "ko": "강호", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "江陵", "ko": "강릉", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "沖兒", "ko": "충아", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "河洛客棧", "ko": "하락객잔", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "法器", "ko": "법기", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "法王", "ko": "법왕", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "法螺功", "ko": "법라공", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "泰山", "ko": "태산", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "泰山十八盤", "ko": "태산십팔반", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "泰山派", "ko": "태산파", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "洞庭湖", "ko": "동정호", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "活死人墓", "ko": "활사인묘", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "浡泥島", "ko": "발니도", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "淑女劍", "ko": "숙녀검", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "混元霹靂手", "ko": "혼원벽력수", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "湘西", "ko": "상서", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "漢人", "ko": "한인", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "瀾滄江", "ko": "난창강", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "火侯", "ko": "화후", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "無忌", "ko": "무기", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "無色庵", "ko": "무색암", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "無量山", "ko": "무량산", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "燒刀子", "ko": "소도자", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "燕子塢", "ko": "연자오", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "猴掌山", "ko": "후장산", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "獨孤九劍", "ko": "독고구검", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "玄冥神掌", "ko": "현명신장", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "玄冰碧火酒", "ko": "현빙벽화주", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "玄鐵", "ko": "현철", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "玄鐵令", "ko": "현철령", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "玄鐵劍", "ko": "현철검", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "玄鐵劍法", "ko": "현철검법", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "率意帖", "ko": "솔의첩", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "玉像", "ko": "옥상", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "玉女心經", "ko": "옥녀심경", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "玉女素心劍法", "ko": "옥녀소심검법", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "玉笛誰家聽落梅", "ko": "옥적수가청낙매", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "玉蜂漿", "ko": "옥봉장", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "王孫", "ko": "왕손", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "王重揚", "ko": "왕중양", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "珍瓏", "ko": "진롱", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "琴聖", "ko": "금성", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "琴譜", "ko": "금보", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "番僧", "ko": "번승", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "白居易", "ko": "백거이", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "白樂天", "ko": "백낙천", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "白眉鷹王", "ko": "백미응왕", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "白馬嘯西風", "ko": "백마소서풍", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "白駝山", "ko": "백타산", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "百花谷", "ko": "백화곡", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "盟主", "ko": "맹주", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "真經", "ko": "진경", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "破刀式", "ko": "파도식", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "破劍式", "ko": "파검식", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "破掌式", "ko": "파장식", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "破槍式", "ko": "파창식", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "破氣式", "ko": "파기식", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "破箭式", "ko": "파전식", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "破索式", "ko": "파삭식", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "破鞭式", "ko": "파편식", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "碧血劍", "ko": "벽혈검", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "祖師爺", "ko": "조사", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "神仙俠侶", "ko": "신선협려", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "神仙姊姊", "ko": "신선 누님", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "神僧", "ko": "신승", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "神功", "ko": "신공", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "神木王鼎", "ko": "신목왕정", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "神杖", "ko": "신장", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "神照經", "ko": "신조경", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "神算子", "ko": "신산자", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "神醫", "ko": "신의", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "神鵰俠侶", "ko": "신조협려", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "神鵰穴", "ko": "신조혈", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "神龍島", "ko": "신룡도", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "福威鑣局", "ko": "복위표국", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "福州", "ko": "복주", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "禪宗", "ko": "선종", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "秘笈", "ko": "비급", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "稽康", "ko": "혜강", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "穴道", "ko": "혈도", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "窮髮", "ko": "궁발", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "笑傲江湖", "ko": "소오강호", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "笑書神俠倚碧鴛", "ko": "소서신협의벽원", "note": null, "confirmed": 0}
+{"kind": "term", "src": "紫衫龍王", "ko": "자삼용왕", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "紫雲洞", "ko": "자운동", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "絕情丹", "ko": "절정단", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "絕情谷", "ko": "절정곡", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "經脈", "ko": "경맥", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "經驗點數", "ko": "경험치", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "總壇", "ko": "총단", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "總舵主", "ko": "총타주", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "總訣式", "ko": "총결식", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "總鏢頭", "ko": "총표두", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "總鑣頭", "ko": "총표두", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "總頭目", "ko": "총두목", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "羅人傑", "ko": "나인걸", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "羅漢伏魔神功", "ko": "나한복마신공", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "群俠", "ko": "군협", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "義兄", "ko": "의형", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "義父", "ko": "의부", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "翠山", "ko": "취산", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "翠羽黃衫", "ko": "취우황삼", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "翡翠杯", "ko": "비취배", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "老尼", "ko": "노니", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "老衲", "ko": "노납", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "聖堂", "ko": "성당", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "臘八粥", "ko": "납팔죽", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "至陽穴", "ko": "지양혈", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "苗人", "ko": "묘인", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "苗家劍法", "ko": "묘가검법", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "苗族", "ko": "묘족", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "范右使", "ko": "범 우사", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "范寬", "ko": "범관", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "荊州", "ko": "형주", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "莊主", "ko": "장주", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "莽牯朱蛤", "ko": "망고주합", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "華山", "ko": "화산", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "華山派", "ko": "화산파", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "華山論劍", "ko": "화산논검", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "萬里獨行", "ko": "만리독행", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "萬鱷島", "ko": "만악도", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "萬鱷潭", "ko": "만악담", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "葵花寶典", "ko": "규화보전", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "蒲團", "ko": "포단", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "蓉兒", "ko": "용아", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "蓮弟", "ko": "연제", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "蔡邕", "ko": "채옹", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "藍教主", "ko": "남 교주", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "藐姑射", "ko": "막고야", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "藥王", "ko": "약왕", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "藥王莊", "ko": "약왕장", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "蘇杭", "ko": "소항", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "蝌蚪文", "ko": "과두문", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "蝠王", "ko": "복왕", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "蝴蝶谷", "ko": "호접곡", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "蝶谷醫仙", "ko": "접곡의선", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "血刀", "ko": "혈도", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "血刀大法", "ko": "혈도대법", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "衡山", "ko": "형산", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "衡山城", "ko": "형산성", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "衡山派", "ko": "형산파", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "衣教主", "ko": "의 교주", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "襄陽", "ko": "양양", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "西域", "ko": "서역", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "西夏", "ko": "서하", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "西晉", "ko": "서진", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "西毒", "ko": "서독", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "西湖", "ko": "서호", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "覺遠", "ko": "각원", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "觀主", "ko": "관주", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "解劍岩", "ko": "해검암", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "諸葛亮", "ko": "제갈량", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "謝法王", "ko": "사 법왕", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "謝護法", "ko": "사 호법", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "護教法王", "ko": "호교법왕", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "護法", "ko": "호법", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "谷主", "ko": "곡주", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "谿山行旅圖", "ko": "계산행려도", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "豬八戒", "ko": "저팔계", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "貞觀", "ko": "정관", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "貧道", "ko": "빈도", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "貴妃", "ko": "귀비", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "貴幫", "ko": "귀방", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "賞善罰惡", "ko": "상선벌악", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "賞善罰惡令", "ko": "상선벌악령", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "賞善罰惡使者", "ko": "상선벌악사자", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "走火入魔", "ko": "주화입마", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "趙客縵胡纓", "ko": "조객만호영", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "足少陰腎經", "ko": "족소음신경", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "足少陽膽經", "ko": "족소양담경", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "軟世派河洛分舵", "ko": "연세파하락분타", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "軟體世界", "ko": "연체세계", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "軟體娃娃", "ko": "연체왜왜", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "輕功", "ko": "경공", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "辟邪劍法", "ko": "벽사검법", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "辟邪劍譜", "ko": "벽사검보", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "逍遙", "ko": "소요", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "逍遙派", "ko": "소요파", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "通犀地龍丸", "ko": "통서지룡환", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "連城訣", "ko": "연성결", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "過兒", "ko": "과아", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "道兄", "ko": "도형", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "道德指數", "ko": "도덕 지수", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "道號", "ko": "도호", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "道長", "ko": "도장", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "達摩", "ko": "달마", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "達摩劍法", "ko": "달마검법", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "達摩劍譜", "ko": "달마검보", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "遠圖公", "ko": "원도공", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "遼東大俠", "ko": "요동대협", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "邪派", "ko": "사파", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "邪道", "ko": "사도", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "郭大俠", "ko": "곽 대협", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "醫仙", "ko": "의선", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "重陽", "ko": "중양", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "重陽宮", "ko": "중양궁", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "野球拳", "ko": "야구권", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "金先生", "ko": "김 선생", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "金刀寨", "ko": "금도채", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "金庸", "ko": "김용", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "金庸堂", "ko": "김용당", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "金庸群俠傳", "ko": "김용군협전", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "金毛獅王", "ko": "금모사왕", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "金氏天書", "ko": "김씨천서", "note": null, "confirmed": 0}
+{"kind": "term", "src": "金盆洗手", "ko": "금분세수", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "金花婆婆", "ko": "금화파파", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "金蛇劍", "ko": "금사검", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "金蛇劍法", "ko": "금사검법", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "金輪寺", "ko": "금륜사", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "金面佛", "ko": "금면불", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "銀葉先生", "ko": "은엽선생", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "銅牌", "ko": "동패", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "鏢局", "ko": "표국", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "鐵丑", "ko": "철추", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "鐵掌山", "ko": "철장산", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "鐵掌神功", "ko": "철장신공", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "鐵燄令", "ko": "철염령", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "鐵琴先生", "ko": "철금선생", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "鐵面", "ko": "철면", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "鐵骨墨萼", "ko": "철골묵악", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "鑣局", "ko": "표국", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "鑣師", "ko": "표사", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "長江", "ko": "장강", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "長青子", "ko": "장청자", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "門徒", "ko": "문도", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "門派", "ko": "문파", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "閉關", "ko": "폐관", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "開山祖師爺", "ko": "개산조사", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "閻王敵", "ko": "염왕적", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "闔廬", "ko": "합려", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "闖王", "ko": "틈왕", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "關門弟子", "ko": "관문제자", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "阿彌陀佛", "ko": "아미타불", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "阿拉", "ko": "알라", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "降龍十八掌", "ko": "항룡십팔장", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "陽教主", "ko": "양 교주", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "陽頂天", "ko": "양정천", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "隔世石", "ko": "격세석", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "雪怪", "ko": "설괴", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "雲南", "ko": "운남", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "雲鶴崖", "ko": "운학애", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "霹靂刀法", "ko": "벽력도법", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "霹靂堂", "ko": "벽력당", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "霹靂彈", "ko": "벽력탄", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "霹靂狂刀", "ko": "벽력광도", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "霹靂秘笈", "ko": "벽력비급", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "靈蛇島", "ko": "영사도", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "青城", "ko": "청성", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "青城四秀", "ko": "청성사수", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "青翼蝠王", "ko": "청익복왕", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "頓悟", "ko": "돈오", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "飛狐外傳", "ko": "비호외전", "note": null, "confirmed": 0}
+{"kind": "term", "src": "飛雪連天射白鹿", "ko": "비설연천사백록", "note": null, "confirmed": 0}
+{"kind": "term", "src": "飲水咒", "ko": "음수주", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "馬屁功", "ko": "마비공", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "驪山", "ko": "여산", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "高昇客棧", "ko": "고승객잔", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "高昌", "ko": "고창", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "魔教", "ko": "마교", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "鴛刀", "ko": "원도", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "鴛鴦刀", "ko": "원앙도", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "鴦刀", "ko": "앙도", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "鷹王", "ko": "응왕", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "鹿鼎記", "ko": "녹정기", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "麥加", "ko": "메카", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "麻溪鋪", "ko": "마계포", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "黃河", "ko": "황하", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "黃老邪", "ko": "황노사", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "黃鐘公", "ko": "황종공", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "黑木令牌", "ko": "흑목영패", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "黑木崖", "ko": "흑목애", "note": "번역 전에 미리 넣은 값 (미확정)", "confirmed": 0}
+{"kind": "term", "src": "黑水潭", "ko": "흑수담", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "黑沼", "ko": "흑소", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "黑道", "ko": "흑도", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "黑龍潭", "ko": "흑룡담", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "黯然銷魂掌", "ko": "암연소혼장", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "龍兒", "ko": "용아", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "龍王", "ko": "용왕", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "龍門", "ko": "용문", "note": "에이전트 제안", "confirmed": 0}
+{"kind": "term", "src": "龍門客棧", "ko": "용문객잔", "note": "에이전트 제안", "confirmed": 0}

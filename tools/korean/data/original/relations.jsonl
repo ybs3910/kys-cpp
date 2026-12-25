@@ -1,0 +1,300 @@
+{"speaker_head": 0, "listener_head": 1, "event_id": 0, "address": "호 형님", "speech": "합쇼체", "note": "胡大哥는 '호 형님', 胡大俠는 '호 대협', 前輩는 '선배님'. 자기를 낮출 때는 '후배', '소제'.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 2, "event_id": 0, "address": "낭자, 영 낭자", "speech": "해요체", "note": "靈姑娘은 '영 낭자'. 독수약왕으로 잘못 안 동안(39-2)만 '선배님'이라 부른다.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 3, "event_id": 0, "address": "묘 대협", "speech": "합쇼체", "note": null, "confirmed": 0}
+{"speaker_head": 0, "listener_head": 4, "event_id": 0, "address": "염기", "speech": "반말", "note": "이름을 그대로 부르며 추궁한다.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 5, "event_id": 0, "address": "선배님", "speech": "합쇼체", "note": "자신은 후배라 이른다. 大師는 대사.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 6, "event_id": 0, "address": "-", "speech": "합쇼체", "note": "육대파 사람들을 한꺼번에 여러분이라 부르며 합쇼체로 비꼰다.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 7, "event_id": 0, "address": "하 장문인, 장문인", "speech": "합쇼체", "note": "7번 초상화가 곤륜파 하 장문인으로 나오는 장면(이벤트 134~165)의 호칭.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 8, "event_id": 0, "address": "선배, 장문인", "speech": "합쇼체", "note": "싸움에서 이긴 뒤에도 합쇼체로 비꼰다.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 9, "event_id": 0, "address": "너", "speech": "반말", "note": "이벤트 126은 원문 賢弟라 아우, 이벤트 955는 원문 張兄이라 장 형으로 부르되 말투는 반말 그대로다.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 10, "event_id": 0, "address": "선배", "speech": "합쇼체", "note": "여럿을 함께 부를 때는 여러 선배.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 11, "event_id": 0, "address": "선배", "speech": "합쇼체", "note": "명교 사람들을 함께 부를 때는 여러분.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 12, "event_id": 0, "address": "선배", "speech": "합쇼체", "note": "여럿을 함께 부를 때는 여러 선배.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 13, "event_id": 0, "address": "선배", "speech": "합쇼체", "note": null, "confirmed": 0}
+{"speaker_head": 0, "listener_head": 14, "event_id": 0, "address": "선배", "speech": "합쇼체", "note": "여럿을 함께 부를 때는 여러 선배.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 15, "event_id": 0, "address": "할머니", "speech": "합쇼체", "note": "老婆婆는 할머니, 您老人家는 어르신, 前輩는 선배, 정체를 안 뒤(이벤트 105)에는 용왕. 왕난고를 구하러 가 적대하는 이벤트 101의 0번과 2번만 반말이다.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 16, "event_id": 0, "address": null, "speech": "합쇼체", "note": "초면의 윗사람.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 17, "event_id": 0, "address": "선배, 왕 선배", "speech": "합쇼체", "note": "원문 前輩, 王前輩.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 18, "event_id": 0, "address": "땡중, 늙은 까까중", "speech": "반말", "note": "적대하는 상대라 건들거리는 반말. 원문 賊禿, 老禿驢.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 19, "event_id": 0, "address": "악 선생", "speech": "합쇼체", "note": null, "confirmed": 0}
+{"speaker_head": 0, "listener_head": 20, "event_id": 0, "address": "막 장문인", "speech": "합쇼체", "note": null, "confirmed": 0}
+{"speaker_head": 0, "listener_head": 21, "event_id": 0, "address": "사태", "speech": "합쇼체", "note": null, "confirmed": 0}
+{"speaker_head": 0, "listener_head": 22, "event_id": 0, "address": "좌냉선", "speech": "반말", "note": "적대하는 상대라 이름을 그대로 부른다.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 23, "event_id": 0, "address": "도장", "speech": "합쇼체", "note": null, "confirmed": 0}
+{"speaker_head": 0, "listener_head": 24, "event_id": 0, "address": "너", "speech": "반말", "note": "적대 관계. 건들거리는 반말. 이벤트 295에서 정했다.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 25, "event_id": 0, "address": "낭자", "speech": "합쇼체", "note": "원문이 教主면 교주, 你/妳면 당신. 속말에서는 낮춰 말한다.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 26, "event_id": 0, "address": "영감", "speech": "반말", "note": "건들거리는 반말. 이름을 안 뒤에는 임 선배, 임 교주로도 부른다.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 27, "event_id": 0, "address": "너", "speech": "반말", "note": "건들거리는 반말. 싸움 뒤 무공을 인정할 때는 당신이라 부른다.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 28, "event_id": 0, "address": "선생", "speech": "합쇼체", "note": "말은 버릇없지만 초면의 연장자라 어미는 합쇼체로 통일했다.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 29, "event_id": 0, "address": "형장", "speech": "합쇼체", "note": "兄台는 '형장', 田兄은 '전 형', 자기는 '소제'. 싸움을 걸거나 죽이러 왔다고 밝히는 장면(304, 306의 싸움 분기와 307, 308)에서는 반말로 '채화음적 놈', '너'라 부른다.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 31, "event_id": 0, "address": "당신들", "speech": "반말", "note": "적대 관계. 네 장주를 한꺼번에 상대할 때만 말을 건다.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 32, "event_id": 0, "address": "당신들", "speech": "반말", "note": "적대 관계. 네 장주를 한꺼번에 상대할 때만 말을 건다.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 33, "event_id": 0, "address": "이장주", "speech": "합쇼체", "note": "기본값. 일부러 도발하거나 맞서 싸우는 이벤트 258, 275에서는 당신들이라 부르며 건들거리는 반말.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 34, "event_id": 0, "address": "대장주, 선배님", "speech": "합쇼체", "note": "기본값. 네 장주와 싸우는 이벤트 275에서는 반말.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 35, "event_id": 0, "address": "영호 형", "speech": "합쇼체", "note": "초면의 협객으로 만나 형으로 대접한다. 일행이 된 뒤에도 같은 말투를 쓴다. 속말에서는 낮춰 말한다.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 36, "event_id": 0, "address": "임형", "speech": "하오체", "note": "또래 협객으로 대한다. 원문이 林公子인 969-2에서는 임 공자라고 한다.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 37, "event_id": 0, "address": "형제, 적 형", "speech": "합쇼체", "note": "초면에는 형제(兄弟), 뒤에는 적 형(狄兄). 초면인 협객을 대하는 기본 말투를 따랐다.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 38, "event_id": 0, "address": "아우", "speech": "반말", "note": "친근한 반말. 처음 만나는 장면(333, 335)에서는 원문 호칭에 따라 젊은 친구, 형제, 형씨, 소형제라 부른다.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 39, "event_id": 0, "address": "용 도주", "speech": "합쇼체", "note": "선배라고도 부른다. 두 도주를 함께 부를 때는 두 분.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 40, "event_id": 0, "address": "목 도주", "speech": "합쇼체", "note": "이 묶음에는 직접 부르는 대사가 없어 용도주에 맞춰 정했다.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 41, "event_id": 0, "address": null, "speech": "합쇼체", "note": null, "confirmed": 0}
+{"speaker_head": 0, "listener_head": 43, "event_id": 0, "address": "선배님", "speech": "합쇼체", "note": null, "confirmed": 0}
+{"speaker_head": 0, "listener_head": 44, "event_id": 0, "address": "악노삼", "speech": "반말", "note": "이벤트 568에서 이긴 뒤로는 사부 행세를 하며 제자(徒兒)라 부른다. 자신은 사부, 이 사부라 일컫는다.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 45, "event_id": 0, "address": "설 선생", "speech": "합쇼체", "note": "첫인사에서만 원문대로 설 선배님이라 부른다. 일행으로 삼은 뒤에도 같은 말투를 쓴다.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 46, "event_id": 0, "address": "정춘추", "speech": "반말", "note": "적대. 소요파 장문인의 신물을 들고 이름을 그대로 부르며 건들거리는 반말을 쓴다.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 47, "event_id": 0, "address": "낭자", "speech": "합쇼체", "note": "이름을 붙일 때는 아자 낭자. 이벤트 557, 588에서 다툼으로 번지는 23번 대사부터는 반말.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 48, "event_id": 0, "address": null, "speech": "반말", "note": "스스로 소인이라 낮추는 종이라 가볍게 낮춰 말한다.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 49, "event_id": 0, "address": "꼬마 스님", "speech": "하오체", "note": "小和尚은 꼬마 스님, 小師父는 스님으로 옮겼다. 또래 젊은이인 단예에게 쓰는 하오체에 맞췄다.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 50, "event_id": 0, "address": "교 방주", "speech": "합쇼체", "note": "기본값은 주인공의 기본 말투에 따른 추정이다. 이벤트 531은 출신을 폭로해 몰아세우는 장면이라 이름 '교봉'을 그대로 부르는 건들거리는 반말을 썼다.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 51, "event_id": 0, "address": "모용 공자", "speech": "합쇼체", "note": "줄여서 공자라고도 부른다. 불만을 드러내는 장면(493-9, 494-3)에서도 합쇼체를 유지했다.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 52, "event_id": 0, "address": "선배님", "speech": "합쇼체", "note": "老先生은 어르신, 前輩는 선배님, 蘇前輩는 소 선배님으로 옮겼다. 스스로는 후배(晚輩)라 한다.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 53, "event_id": 0, "address": "단 형", "speech": "하오체", "note": "대사가 한 줄(487-43)뿐이라 잠정으로 정했다. 남에게 가리킬 때는 단 형제(段兄弟).", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 54, "event_id": 0, "address": "원 형", "speech": "합쇼체", "note": "자칭은 소제 또는 저.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 55, "event_id": 0, "address": "곽 대협", "speech": "합쇼체", "note": "자신을 후배(晚輩)라 일컫고, 원문이 前輩면 선배라 부른다.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 56, "event_id": 0, "address": "황 여협", "speech": "합쇼체", "note": "자신을 후배(晚輩)라 일컫는다.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 58, "event_id": 0, "address": "양 형", "speech": "합쇼체", "note": "이름을 듣기 전에는 형장(兄台)이라 부른다.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 59, "event_id": 0, "address": "용 낭자", "speech": "합쇼체", "note": "이름을 듣기 전에는 낭자라 부른다.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 61, "event_id": 0, "address": "형씨, 구양 공자", "speech": "반말", "note": "초면에는 형씨(兄台), 동료가 된 뒤에는 구양 공자. 건들거리는 반말.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 62, "event_id": 0, "address": "금륜법왕, 늙은 땡중", "speech": "반말", "note": "이벤트 631에서 초상화 62번은 금륜법왕이다. 적대하는 상대라 건들거리는 반말. 원문 老禿賊은 늙은 땡중.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 63, "event_id": 0, "address": "낭자, 정 낭자", "speech": "합쇼체", "note": "在下라 자칭하며 예를 갖춘다.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 64, "event_id": 0, "address": "선배", "speech": "합쇼체", "note": "자칭은 후배 또는 저. 원문이 老前輩면 노선배, 周老前輩면 주 노선배.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 65, "event_id": 0, "address": "대사", "speech": "합쇼체", "note": "前輩는 '선배님'. 자기는 '후배', '저'.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 66, "event_id": 0, "address": "선배님", "speech": "합쇼체", "note": "스스로를 후배(晚輩)라 낮춘다. 속말에서는 할멈이라 한다.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 67, "event_id": 0, "address": "선배", "speech": "합쇼체", "note": "이벤트 450에서 67번은 철장방 방주다. 원문이 前輩, 晚輩로 예를 갖추므로 합쇼체로 했고 老伯은 어르신으로 옮겼다. 결말 이벤트 1015의 악인 무리에게는 반말.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 68, "event_id": 0, "address": "도장", "speech": "합쇼체", "note": "선배, 구 장문인이라고도 부른다.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 69, "event_id": 0, "address": "노선배", "speech": "합쇼체", "note": "이벤트 460에서 개고기를 먹는 늙은 거지(老叫化)에게 하는 말. 원문 老前輩.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 70, "event_id": 0, "address": "방장", "speech": "합쇼체", "note": "원문에 따라 대사라고도 부른다. 스스로는 후배라 칭한다.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 71, "event_id": 0, "address": "너", "speech": "반말", "note": "건들거리는 반말. 이벤트 609에서는 교주, 611에서는 영감(老頭)이라고도 부른다.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 72, "event_id": 0, "address": null, "speech": "합쇼체", "note": "네 사람을 함께 상대하는 장면이라 합쇼체로 통일했다. 넷을 함께 부를 때는 네 분, 여러분.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 73, "event_id": 0, "address": "어르신", "speech": "합쇼체", "note": "조언자가 스스로를 늙은이라 일컫는 노인이라 윗사람으로 대한다. 혼잣말은 반말로 둔다.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 74, "event_id": 0, "address": "(호칭 없음)", "speech": "합쇼체", "note": "속마음(<...>)은 반말 혼잣말.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 75, "event_id": 0, "address": null, "speech": "합쇼체", "note": "네 사람을 함께 상대하는 장면이라 합쇼체로 통일했다. 넷을 함께 부를 때는 네 분, 여러분.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 76, "event_id": 0, "address": "왕 낭자", "speech": "하오체", "note": "원문 王姑娘. 청자 번호는 LeaveTeam 인물 번호를 초상화 번호로 본 것이다.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 78, "event_id": 0, "address": "형장", "speech": "합쇼체", "note": "초면의 곤륜파 제자. 원문 호칭은 這位大哥.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 79, "event_id": 0, "address": "형님", "speech": "합쇼체", "note": "원문 大哥, 兄台. 초면의 강호 사람에게 넉살 좋게 붙이는 호칭.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 80, "event_id": 0, "address": null, "speech": "합쇼체", "note": "초면에 길을 묻는 77에서는 합쇼체. 싸워 이긴 뒤 목숨을 비는 80에서는 반말.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 81, "event_id": 0, "address": null, "speech": "합쇼체", "note": "초면의 화산파 제자", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 82, "event_id": 0, "address": null, "speech": "합쇼체", "note": null, "confirmed": 0}
+{"speaker_head": 0, "listener_head": 83, "event_id": 0, "address": "당신들", "speech": "반말", "note": "건들거리며 놀린다.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 84, "event_id": 0, "address": null, "speech": "합쇼체", "note": "시비를 거는 204와 232에서는 건들거리는 반말.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 85, "event_id": 0, "address": "그쪽", "speech": "합쇼체", "note": "조롱할 때에도 합쇼체로 비꼰다.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 86, "event_id": 0, "address": null, "speech": "반말", "note": "적대하는 청성파 제자에게 쓰는 기본값이다. 비위를 맞추며 찾아간 292에서는 후 형(侯兄)이라 부르며 합쇼체를 쓰고, 초면인 강호인에게 말하는 577도 합쇼체다.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 87, "event_id": 0, "address": "너희", "speech": "반말", "note": "적대하거나 실랑이하는 상대라 건들거리는 반말로 통일했다.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 88, "event_id": 0, "address": "형제", "speech": "합쇼체", "note": "교도인 척 흑목영패를 보이며 지나가는 장면(317). 원문 這位弟兄.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 90, "event_id": 0, "address": "형씨", "speech": "합쇼체", "note": "스스로는 저라 칭한다.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 91, "event_id": 0, "address": "너희", "speech": "반말", "note": "적대하는 상대라 건들거리는 반말.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 92, "event_id": 0, "address": null, "speech": "반말", "note": "적대. 호칭 없이 이봐라고 부른다.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 93, "event_id": 0, "address": "여러분", "speech": "합쇼체", "note": "這位大哥는 '이 형님'. 자기를 낮출 때는 '소제'.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 94, "event_id": 0, "address": "-", "speech": "반말", "note": "건들거리며 놀린다.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 95, "event_id": 0, "address": "-", "speech": "합쇼체", "note": null, "confirmed": 0}
+{"speaker_head": 0, "listener_head": 96, "event_id": 0, "address": "스님", "speech": "합쇼체", "note": null, "confirmed": 0}
+{"speaker_head": 0, "listener_head": 97, "event_id": 0, "address": "너희", "speech": "반말", "note": "적대하는 무리에게 하는 건들거리는 반말. 이벤트 606에서 모인 무리 전체에게 한 말이다.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 104, "event_id": 0, "address": "수리 형", "speech": "반말", "note": "원문 鵰兄.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 105, "event_id": 0, "address": null, "speech": "해요체", "note": "객잔에 묵으며 하는 감상은 혼잣말 반말로 옮긴다.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 106, "event_id": 0, "address": "점소이 형", "speech": "해요체", "note": "小二哥를 부르는 말로 쓸 때는 점소이 형, 가리키는 말로 쓸 때는 점소이로 옮겼다.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 109, "event_id": 0, "address": "왕 낭자", "speech": "합쇼체", "note": null, "confirmed": 0}
+{"speaker_head": 0, "listener_head": 110, "event_id": 0, "address": "어르신", "speech": "합쇼체", "note": "원문 老伯.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 111, "event_id": 0, "address": "소보 형", "speech": "합쇼체", "note": "원문 小寶兄. 兄台는 형장.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 112, "event_id": 0, "address": "낭자", "speech": "합쇼체", "note": "속마음(<...>)은 반말.", "confirmed": 0}
+{"speaker_head": 0, "listener_head": 114, "event_id": 0, "address": null, "speech": "해요체", "note": "현대인끼리의 가벼운 존댓말. 자신은 저라고 한다.", "confirmed": 0}
+{"speaker_head": 1, "listener_head": 0, "event_id": 0, "address": "소형제", "speech": "하게체", "note": "싸움을 걸거나 화낼 때는 반말로 '녀석'이라 부를 수 있다.", "confirmed": 0}
+{"speaker_head": 1, "listener_head": 2, "event_id": 0, "address": "낭자", "speech": "하오체", "note": "초면의 젊은 여자라 하게체 대신 하오체로 정했다.", "confirmed": 0}
+{"speaker_head": 1, "listener_head": 3, "event_id": 0, "address": "당신", "speech": "하오체", "note": "아버지의 원수로 여기는 손윗사람이라 반말 대신 날 선 하오체로 했다.", "confirmed": 0}
+{"speaker_head": 1, "listener_head": 4, "event_id": 0, "address": "네놈", "speech": "반말", "note": "아버지의 원수.", "confirmed": 0}
+{"speaker_head": 2, "listener_head": 0, "event_id": 0, "address": "당신", "speech": "해요체", "note": "公子는 '공자', 小子는 '이봐요'로 옮겼다.", "confirmed": 0}
+{"speaker_head": 2, "listener_head": 1, "event_id": 0, "address": "호 공자", "speech": "해요체", "note": null, "confirmed": 0}
+{"speaker_head": 3, "listener_head": 0, "event_id": 0, "address": "소형제", "speech": "하게체", "note": "少俠는 '소협'. 자기를 가리키는 苗某는 '이 묘 아무개'.", "confirmed": 0}
+{"speaker_head": 3, "listener_head": 1, "event_id": 0, "address": "자네", "speech": "하게체", "note": "이름을 부를 때는 '호비'. 令尊은 '자네 부친'.", "confirmed": 0}
+{"speaker_head": 3, "listener_head": 97, "event_id": 0, "address": "너희", "speech": "반말", "note": "습격해 온 적.", "confirmed": 0}
+{"speaker_head": 4, "listener_head": 0, "event_id": 0, "address": "소협", "speech": "하오체", "note": null, "confirmed": 0}
+{"speaker_head": 4, "listener_head": 1, "event_id": 0, "address": "애송이", "speech": "반말", "note": null, "confirmed": 0}
+{"speaker_head": 5, "listener_head": 0, "event_id": 0, "address": "소형제", "speech": "반말", "note": "자신은 이 늙은이라 이른다. 싸움에서 진 뒤에는 소협이라 부른다.", "confirmed": 0}
+{"speaker_head": 5, "listener_head": 9, "event_id": 0, "address": "무기", "speech": "반말", "note": null, "confirmed": 0}
+{"speaker_head": 6, "listener_head": 0, "event_id": 0, "address": "-", "speech": "해라체", "note": "너라고 부르며 젊은것이라 꾸짖는다.", "confirmed": 0}
+{"speaker_head": 6, "listener_head": 77, "event_id": 0, "address": "너희", "speech": "해라체", "note": "스승이 제자들에게 하는 훈시.", "confirmed": 0}
+{"speaker_head": 7, "listener_head": 0, "event_id": 0, "address": null, "speech": "하오체", "note": null, "confirmed": 0}
+{"speaker_head": 7, "listener_head": 8, "event_id": 0, "address": null, "speech": "하오체", "note": "이벤트 81에서 같은 육대파 편끼리 하는 말.", "confirmed": 0}
+{"speaker_head": 8, "listener_head": 0, "event_id": 0, "address": "젊은이", "speech": "하게체", "note": "원문 小兄弟. 화가 나면 이놈(小子)이라 한다.", "confirmed": 0}
+{"speaker_head": 8, "listener_head": 9, "event_id": 0, "address": "자네", "speech": "하게체", "note": null, "confirmed": 0}
+{"speaker_head": 8, "listener_head": 70, "event_id": 0, "address": "현자 대사", "speech": "하오체", "note": "함께 가자고 권하는 말은 -ㅂ시다로 옮겼다.", "confirmed": 0}
+{"speaker_head": 9, "listener_head": 0, "event_id": 0, "address": "형님", "speech": "합쇼체", "note": "원문 大哥. 처음 만나는 이벤트 70에서는 호칭 없이 말한다. 이벤트 955는 원문이 公子라 공자로 부른다.", "confirmed": 0}
+{"speaker_head": 9, "listener_head": 5, "event_id": 0, "address": "태사부", "speech": "합쇼체", "note": "자신을 무기라고 칭한다.", "confirmed": 0}
+{"speaker_head": 9, "listener_head": 13, "event_id": 0, "address": "의부", "speech": "합쇼체", "note": "자신을 소자 또는 무기라고 칭한다.", "confirmed": 0}
+{"speaker_head": 9, "listener_head": 16, "event_id": 0, "address": "호 백부님", "speech": "합쇼체", "note": "호청우의 아내는 사모님이라 부른다.", "confirmed": 0}
+{"speaker_head": 10, "listener_head": 0, "event_id": 0, "address": "자네", "speech": "하게체", "note": null, "confirmed": 0}
+{"speaker_head": 11, "listener_head": 0, "event_id": 0, "address": "소협", "speech": "하게체", "note": "다른 명교 고수들과 맞췄다.", "confirmed": 0}
+{"speaker_head": 11, "listener_head": 18, "event_id": 0, "address": "너", "speech": "반말", "note": "침입한 적에게 하는 말.", "confirmed": 0}
+{"speaker_head": 12, "listener_head": 0, "event_id": 0, "address": "자네", "speech": "하게체", "note": null, "confirmed": 0}
+{"speaker_head": 12, "listener_head": 14, "event_id": 0, "address": "자네", "speech": "하게체", "note": "12번을 응왕(늙은 매)으로 보았다. 상대를 박쥐라 부른다.", "confirmed": 0}
+{"speaker_head": 13, "listener_head": 0, "event_id": 0, "address": "너", "speech": "반말", "note": "퉁명스럽게 내친다.", "confirmed": 0}
+{"speaker_head": 13, "listener_head": 9, "event_id": 0, "address": "무기", "speech": "반말", "note": "자신을 의부라고 칭한다.", "confirmed": 0}
+{"speaker_head": 14, "listener_head": 0, "event_id": 0, "address": "자네", "speech": "하게체", "note": null, "confirmed": 0}
+{"speaker_head": 14, "listener_head": 12, "event_id": 0, "address": "응왕", "speech": "하게체", "note": "14번을 박쥐라 불리는 쪽으로 보았다.", "confirmed": 0}
+{"speaker_head": 15, "listener_head": 0, "event_id": 0, "address": "애송이", "speech": "반말", "note": "노인의 하대. 小子는 애송이, 小娃兒는 어린것으로 옮겼다.", "confirmed": 0}
+{"speaker_head": 16, "listener_head": 0, "event_id": 0, "address": null, "speech": "하게체", "note": null, "confirmed": 0}
+{"speaker_head": 16, "listener_head": 9, "event_id": 0, "address": "무기", "speech": "반말", "note": null, "confirmed": 0}
+{"speaker_head": 16, "listener_head": 17, "event_id": 0, "address": "당신", "speech": "하오체", "note": "주인공에게 아내를 가리킬 때는 안사람.", "confirmed": 0}
+{"speaker_head": 17, "listener_head": 0, "event_id": 0, "address": "소협", "speech": "해요체", "note": "스스로는 나, 우리 부부라 한다.", "confirmed": 0}
+{"speaker_head": 17, "listener_head": 16, "event_id": 0, "address": "사형", "speech": "해요체", "note": "남편이지만 동문이라 사형이라 부른다.", "confirmed": 0}
+{"speaker_head": 18, "listener_head": 0, "event_id": 0, "address": "이놈, 이 꼬마", "speech": "반말", "note": "원문 小子는 이놈, 小朋友는 꼬마.", "confirmed": 0}
+{"speaker_head": 18, "listener_head": 11, "event_id": 0, "address": "너", "speech": "반말", "note": null, "confirmed": 0}
+{"speaker_head": 19, "listener_head": 0, "event_id": 0, "address": "소협", "speech": "하오체", "note": "자칭은 나, 이 악모", "confirmed": 0}
+{"speaker_head": 19, "listener_head": 22, "event_id": 0, "address": null, "speech": "하오체", "note": null, "confirmed": 0}
+{"speaker_head": 19, "listener_head": 35, "event_id": 0, "address": "충아", "speech": "반말", "note": "사부가 제자에게 쓰는 해라체", "confirmed": 0}
+{"speaker_head": 20, "listener_head": 0, "event_id": 0, "address": "자네", "speech": "하게체", "note": null, "confirmed": 0}
+{"speaker_head": 20, "listener_head": 22, "event_id": 0, "address": "좌 맹주", "speech": "하오체", "note": null, "confirmed": 0}
+{"speaker_head": 20, "listener_head": 23, "event_id": 0, "address": null, "speech": "하오체", "note": "동료 장문인.", "confirmed": 0}
+{"speaker_head": 20, "listener_head": 35, "event_id": 0, "address": "자네", "speech": "하게체", "note": null, "confirmed": 0}
+{"speaker_head": 20, "listener_head": 84, "event_id": 0, "address": "비 형", "speech": "하오체", "note": "이벤트 187~189의 숭산파 비 씨에게 하는 말.", "confirmed": 0}
+{"speaker_head": 21, "listener_head": 0, "event_id": 0, "address": null, "speech": "하오체", "note": "화산파 쪽 상대로서 대한다.", "confirmed": 0}
+{"speaker_head": 21, "listener_head": 22, "event_id": 0, "address": "좌 맹주", "speech": "하오체", "note": null, "confirmed": 0}
+{"speaker_head": 22, "listener_head": 0, "event_id": 0, "address": "소형제", "speech": "반말", "note": "해라체. 얕볼 때는 애송이라 부른다.", "confirmed": 0}
+{"speaker_head": 22, "listener_head": 19, "event_id": 0, "address": "악 선생", "speech": "하오체", "note": "악 형이라고도 부른다. 패한 뒤에는 이름을 그대로 부른다.", "confirmed": 0}
+{"speaker_head": 22, "listener_head": 20, "event_id": 0, "address": "막 형", "speech": "하오체", "note": "추궁할 때는 막대 선생이라 부른다.", "confirmed": 0}
+{"speaker_head": 22, "listener_head": 21, "event_id": 0, "address": "사태", "speech": "하오체", "note": null, "confirmed": 0}
+{"speaker_head": 22, "listener_head": 23, "event_id": 0, "address": "도형", "speech": "하오체", "note": null, "confirmed": 0}
+{"speaker_head": 23, "listener_head": 0, "event_id": 0, "address": null, "speech": "하오체", "note": null, "confirmed": 0}
+{"speaker_head": 23, "listener_head": 19, "event_id": 0, "address": null, "speech": "하오체", "note": "화산파 전체를 상대로 말한다.", "confirmed": 0}
+{"speaker_head": 23, "listener_head": 20, "event_id": 0, "address": null, "speech": "하오체", "note": "동료 장문인.", "confirmed": 0}
+{"speaker_head": 23, "listener_head": 22, "event_id": 0, "address": "그대", "speech": "하오체", "note": null, "confirmed": 0}
+{"speaker_head": 24, "listener_head": 0, "event_id": 0, "address": "너", "speech": "반말(해라체)", "note": "패한 뒤에도 굽히지 않는 적대 관계.", "confirmed": 0}
+{"speaker_head": 25, "listener_head": 0, "event_id": 0, "address": "공자", "speech": "해요체", "note": "자칭은 소녀(小女子) 또는 저. 원문이 你인 대목(적으로 오해한 동안과 직후)은 당신이라 부른다. 적대하는 대목에서도 해요체를 유지한다.", "confirmed": 0}
+{"speaker_head": 26, "listener_head": 0, "event_id": 0, "address": "소형제", "speech": "반말", "note": "처음 만난 276에서는 호칭 없이 너라고 한다.", "confirmed": 0}
+{"speaker_head": 26, "listener_head": 27, "event_id": 0, "address": "동방불패", "speech": "반말", "note": null, "confirmed": 0}
+{"speaker_head": 26, "listener_head": 33, "event_id": 0, "address": "너", "speech": "반말", "note": null, "confirmed": 0}
+{"speaker_head": 27, "listener_head": 0, "event_id": 0, "address": "너", "speech": "반말", "note": null, "confirmed": 0}
+{"speaker_head": 27, "listener_head": 26, "event_id": 0, "address": "임 교주", "speech": "하오체", "note": "2인칭은 당신.", "confirmed": 0}
+{"speaker_head": 27, "listener_head": 34, "event_id": 0, "address": "황종공", "speech": "반말", "note": null, "confirmed": 0}
+{"speaker_head": 28, "listener_head": 0, "event_id": 0, "address": "이놈, 너", "speech": "반말", "note": null, "confirmed": 0}
+{"speaker_head": 29, "listener_head": 0, "event_id": 0, "address": "형제", "speech": "반말", "note": "해체(-지, -군, -나?). 兄弟와 兄台 모두 '형제'로 옮긴다.", "confirmed": 0}
+{"speaker_head": 30, "listener_head": 35, "event_id": 0, "address": "너", "speech": "반말", "note": "해라체. 태사숙이 도손에게 하는 말. 검법을 전한 뒤에는 충아라 부른다.", "confirmed": 0}
+{"speaker_head": 31, "listener_head": 0, "event_id": 0, "address": "이놈", "speech": "반말", "note": "해라체. 처음부터 적대한다.", "confirmed": 0}
+{"speaker_head": 31, "listener_head": 32, "event_id": 0, "address": "셋째 형님", "speech": "하오체", "note": "원문 三哥. 장면상 초상화 31이 넷째, 32가 셋째(독필옹)다.", "confirmed": 0}
+{"speaker_head": 31, "listener_head": 33, "event_id": 0, "address": "둘째 형님", "speech": "하오체", "note": "의형제 사이의 아우.", "confirmed": 0}
+{"speaker_head": 32, "listener_head": 0, "event_id": 0, "address": "이놈", "speech": "반말", "note": "해라체. 처음부터 적대한다.", "confirmed": 0}
+{"speaker_head": 32, "listener_head": 31, "event_id": 0, "address": "넷째", "speech": "하게체", "note": "원문 四弟. 흑백자가 아우들에게 쓰는 말투와 맞췄다.", "confirmed": 0}
+{"speaker_head": 32, "listener_head": 33, "event_id": 0, "address": "둘째 형님", "speech": "하오체", "note": "의형제 사이의 아우.", "confirmed": 0}
+{"speaker_head": 33, "listener_head": 0, "event_id": 0, "address": "소협", "speech": "하오체", "note": "기본값. 싸움에 진 직후(258-8)와 임노괴가 풀려난 뒤(이벤트 275)에는 이놈이라 부르며 해라체 반말.", "confirmed": 0}
+{"speaker_head": 33, "listener_head": 26, "event_id": 0, "address": "교주", "speech": "합쇼체", "note": "동방불패가 진 뒤 임아행을 교주로 받든다.", "confirmed": 0}
+{"speaker_head": 33, "listener_head": 27, "event_id": 0, "address": "교주", "speech": "합쇼체", "note": null, "confirmed": 0}
+{"speaker_head": 33, "listener_head": 31, "event_id": 0, "address": "셋째", "speech": "하게체", "note": "의형제 사이의 형.", "confirmed": 0}
+{"speaker_head": 33, "listener_head": 32, "event_id": 0, "address": "넷째", "speech": "하게체", "note": "의형제 사이의 형.", "confirmed": 0}
+{"speaker_head": 33, "listener_head": 34, "event_id": 0, "address": "큰형님", "speech": "하오체", "note": "의형제 사이의 아우.", "confirmed": 0}
+{"speaker_head": 34, "listener_head": 0, "event_id": 0, "address": "소협", "speech": "하오체", "note": "원문의 小兄弟도 소협으로 통일. 적대하는 이벤트 275에서도 하오체를 유지한다.", "confirmed": 0}
+{"speaker_head": 34, "listener_head": 27, "event_id": 0, "address": "교주", "speech": "합쇼체", "note": "자신은 소인, 속하라 이른다.", "confirmed": 0}
+{"speaker_head": 34, "listener_head": 33, "event_id": 0, "address": "둘째", "speech": "하게체", "note": "의형제 사이의 형. 아우들 모두에게 하는 말도 하게체.", "confirmed": 0}
+{"speaker_head": 35, "listener_head": 0, "event_id": 0, "address": "형제", "speech": "반말", "note": "동료로서 친근하게", "confirmed": 0}
+{"speaker_head": 35, "listener_head": 19, "event_id": 0, "address": "사부님", "speech": "합쇼체", "note": "자칭은 제자", "confirmed": 0}
+{"speaker_head": 35, "listener_head": 20, "event_id": 0, "address": "막 장문인", "speech": "합쇼체", "note": null, "confirmed": 0}
+{"speaker_head": 35, "listener_head": 21, "event_id": 0, "address": "사태", "speech": "합쇼체", "note": null, "confirmed": 0}
+{"speaker_head": 35, "listener_head": 22, "event_id": 0, "address": "좌냉선", "speech": "반말", "note": "적대", "confirmed": 0}
+{"speaker_head": 35, "listener_head": 23, "event_id": 0, "address": "도장", "speech": "합쇼체", "note": null, "confirmed": 0}
+{"speaker_head": 35, "listener_head": 30, "event_id": 0, "address": "태사숙", "speech": "합쇼체", "note": "정체를 알기 전에는 선배라 부른다. 자칭은 도손.", "confirmed": 0}
+{"speaker_head": 35, "listener_head": 81, "event_id": 0, "address": null, "speech": "반말", "note": "사제들에게 하는 말", "confirmed": 0}
+{"speaker_head": 36, "listener_head": 0, "event_id": 0, "address": "소협", "speech": "하오체", "note": "원문이 公子로 부르는 대사(286-1, 969-0)에서는 공자라고 한다.", "confirmed": 0}
+{"speaker_head": 36, "listener_head": 24, "event_id": 0, "address": "여창해", "speech": "반말(해라체)", "note": "부모의 원수. 이름을 그대로 부른다.", "confirmed": 0}
+{"speaker_head": 37, "listener_head": 0, "event_id": 0, "address": "형장, 공자", "speech": "합쇼체", "note": "구출 직후에는 형장(兄台), 뒤에 다시 만났을 때는 공자(公子).", "confirmed": 0}
+{"speaker_head": 38, "listener_head": 0, "event_id": 0, "address": "형님", "speech": "해요체", "note": "처음 만나는 장면(333, 335)과 합류 대사(14, 337)에서는 호칭 없이 말한다.", "confirmed": 0}
+{"speaker_head": 38, "listener_head": 39, "event_id": 0, "address": null, "speech": "합쇼체", "note": "소인이라 자칭한다. 두 도주를 함께 부를 때는 두 분.", "confirmed": 0}
+{"speaker_head": 38, "listener_head": 40, "event_id": 0, "address": null, "speech": "합쇼체", "note": "소인이라 자칭한다.", "confirmed": 0}
+{"speaker_head": 39, "listener_head": 0, "event_id": 0, "address": "공자", "speech": "하오체", "note": null, "confirmed": 0}
+{"speaker_head": 39, "listener_head": 38, "event_id": 0, "address": "석 형제", "speech": "하오체", "note": "때로 석 방주라고도 부른다. 2인칭은 그대.", "confirmed": 0}
+{"speaker_head": 39, "listener_head": 40, "event_id": 0, "address": "아우", "speech": "하오체", "note": "제3자에게 말할 때는 목 아우.", "confirmed": 0}
+{"speaker_head": 40, "listener_head": 0, "event_id": 0, "address": "공자", "speech": "하오체", "note": "용도주에 맞춰 정했다.", "confirmed": 0}
+{"speaker_head": 40, "listener_head": 38, "event_id": 0, "address": "석 형제", "speech": "하오체", "note": "2인칭은 그대.", "confirmed": 0}
+{"speaker_head": 40, "listener_head": 39, "event_id": 0, "address": "형님", "speech": "하오체", "note": null, "confirmed": 0}
+{"speaker_head": 41, "listener_head": 0, "event_id": 0, "address": "공자", "speech": "하오체", "note": "원문 호칭이 公子, 少俠, 兄弟로 바뀌는 곳은 원문을 따른다.", "confirmed": 0}
+{"speaker_head": 41, "listener_head": 43, "event_id": 0, "address": "장문인", "speech": "하오체", "note": null, "confirmed": 0}
+{"speaker_head": 42, "listener_head": 0, "event_id": 0, "address": "소협", "speech": "합쇼체", "note": "원문이 公子면 공자.", "confirmed": 0}
+{"speaker_head": 42, "listener_head": 43, "event_id": 0, "address": "장문인", "speech": "하오체", "note": null, "confirmed": 0}
+{"speaker_head": 43, "listener_head": 0, "event_id": 0, "address": "애송이", "speech": "반말", "note": null, "confirmed": 0}
+{"speaker_head": 43, "listener_head": 41, "event_id": 0, "address": "두 분", "speech": "하오체", "note": null, "confirmed": 0}
+{"speaker_head": 44, "listener_head": 0, "event_id": 0, "address": "너", "speech": "반말", "note": "해라체. 싸우기 전에는 이 녀석(你這小子)이라 부른다. 이벤트 568에서 진 뒤 마지못해 사부라 부르지만 말투는 반말 그대로다. 이벤트 975에서는 거꾸로 주인공을 제자라 부르며 우긴다.", "confirmed": 0}
+{"speaker_head": 45, "listener_head": 0, "event_id": 0, "address": "소협", "speech": "합쇼체", "note": "원문에 따라 귀하, 공자라고도 부른다. 소요파 장문인의 신물을 본 뒤로는 스스로를 제자라 칭한다.", "confirmed": 0}
+{"speaker_head": 45, "listener_head": 52, "event_id": 0, "address": "사부님", "speech": "합쇼체", "note": null, "confirmed": 0}
+{"speaker_head": 46, "listener_head": 0, "event_id": 0, "address": "너", "speech": "반말", "note": "적대. 주인공을 죽이려 든다.", "confirmed": 0}
+{"speaker_head": 47, "listener_head": 0, "event_id": 0, "address": "너", "speech": "반말", "note": null, "confirmed": 0}
+{"speaker_head": 47, "listener_head": 48, "event_id": 0, "address": "철축", "speech": "반말", "note": "종에게 하는 하대.", "confirmed": 0}
+{"speaker_head": 47, "listener_head": 92, "event_id": 0, "address": "이사형", "speech": "해요체", "note": null, "confirmed": 0}
+{"speaker_head": 48, "listener_head": 0, "event_id": 0, "address": "소협", "speech": "합쇼체", "note": "이벤트 557, 588의 22번 대사만 아자의 말을 받아 쫓아내는 장면이라 반말.", "confirmed": 0}
+{"speaker_head": 48, "listener_head": 47, "event_id": 0, "address": "아자 낭자", "speech": "합쇼체", "note": null, "confirmed": 0}
+{"speaker_head": 49, "listener_head": 0, "event_id": 0, "address": "시주", "speech": "합쇼체", "note": "일행으로 소림사까지 온 뒤(506)에는 형님(大哥)이라 부른다.", "confirmed": 0}
+{"speaker_head": 49, "listener_head": 52, "event_id": 0, "address": "노선배", "speech": "합쇼체", "note": "老前輩는 노선배, 前輩는 선배로 옮겼다.", "confirmed": 0}
+{"speaker_head": 50, "listener_head": 0, "event_id": 0, "address": null, "speech": "하오체", "note": "이벤트 531에는 호칭이 나오지 않는다.", "confirmed": 0}
+{"speaker_head": 51, "listener_head": 0, "event_id": 0, "address": "귀하", "speech": "하오체", "note": "일행이 된 뒤(이벤트 511)에는 원문이 兄弟라 형제라고 부른다.", "confirmed": 0}
+{"speaker_head": 51, "listener_head": 53, "event_id": 0, "address": null, "speech": "반말", "note": "얼간이라 부르며 꾸짖는다.", "confirmed": 0}
+{"speaker_head": 51, "listener_head": 70, "event_id": 0, "address": "대사", "speech": "하오체", "note": "원문에 따라 방장이라고도 부른다.", "confirmed": 0}
+{"speaker_head": 51, "listener_head": 109, "event_id": 0, "address": null, "speech": "반말", "note": "남에게 가리킬 때는 사촌 누이(表妹).", "confirmed": 0}
+{"speaker_head": 52, "listener_head": 0, "event_id": 0, "address": "젊은이, 공자, 소협", "speech": "하오체", "note": "원문의 小兄弟는 젊은이, 公子는 공자, 少俠은 소협으로 옮겼다.", "confirmed": 0}
+{"speaker_head": 52, "listener_head": 45, "event_id": 0, "address": "모화", "speech": "반말", "note": "제자에게 하는 해라체.", "confirmed": 0}
+{"speaker_head": 52, "listener_head": 49, "event_id": 0, "address": "사제", "speech": "하오체", "note": "진롱을 풀기 전(534)에는 꼬마 스님, 신승이라 부른다. 장문인이 된 뒤(535 이후)에는 사제, 장문인 사제라 부르며 그대라고 가리킨다.", "confirmed": 0}
+{"speaker_head": 53, "listener_head": 0, "event_id": 0, "address": "형제", "speech": "하오체", "note": null, "confirmed": 0}
+{"speaker_head": 53, "listener_head": 109, "event_id": 0, "address": "신선 누님", "speech": "합쇼체", "note": null, "confirmed": 0}
+{"speaker_head": 54, "listener_head": 0, "event_id": 0, "address": "그대", "speech": "하오체", "note": "원문이 小兄弟로 부르는 곳은 소형제. 자칭은 원 모.", "confirmed": 0}
+{"speaker_head": 55, "listener_head": 0, "event_id": 0, "address": "그대", "speech": "하오체", "note": "이벤트 1015(결말 직전, 주인공이 악행을 쌓은 분기)에서 정했다.", "confirmed": 0}
+{"speaker_head": 56, "listener_head": 0, "event_id": 0, "address": "그대", "speech": "하오체", "note": "이벤트 1015(결말 직전, 주인공이 악행을 쌓은 분기)에서 정했다.", "confirmed": 0}
+{"speaker_head": 57, "listener_head": 0, "event_id": 0, "address": "이놈", "speech": "반말", "note": "해라체. 원문 小子를 이놈으로 옮겼다. 이벤트 1015에서 정했다.", "confirmed": 0}
+{"speaker_head": 58, "listener_head": 0, "event_id": 0, "address": "소협", "speech": "하오체", "note": "원문이 兄台면 형장, 兄弟면 형제로 옮긴다. 이벤트 436에서는 은인으로 여겨 형제라 부른다.", "confirmed": 0}
+{"speaker_head": 58, "listener_head": 59, "event_id": 0, "address": "용아", "speech": "반말", "note": "부부 사이의 다정한 반말. 옛 스승이므로 너라고 부르지 않고 용아로만 부른다.", "confirmed": 0}
+{"speaker_head": 59, "listener_head": 0, "event_id": 0, "address": "소협", "speech": "해요체", "note": "초면의 젊은 협객에게 담담하게 말한다.", "confirmed": 0}
+{"speaker_head": 59, "listener_head": 58, "event_id": 0, "address": "과아", "speech": "반말", "note": "부부이자 옛 스승으로서의 다정한 반말. 너라고 부른다.", "confirmed": 0}
+{"speaker_head": 60, "listener_head": 0, "event_id": 0, "address": "이놈", "speech": "반말", "note": "해라체. 원문 小子를 이놈으로 옮겼다. 이벤트 1015에서 정했다.", "confirmed": 0}
+{"speaker_head": 61, "listener_head": 0, "event_id": 0, "address": "네놈, 이놈", "speech": "반말", "note": "동료가 된 뒤에도 같은 반말이다.", "confirmed": 0}
+{"speaker_head": 62, "listener_head": 0, "event_id": 0, "address": "너", "speech": "반말", "note": "해라체. 이벤트 1015에서 정했다.", "confirmed": 0}
+{"speaker_head": 63, "listener_head": 0, "event_id": 0, "address": "공자", "speech": "해요체", "note": "원문의 你도 공자로 통일.", "confirmed": 0}
+{"speaker_head": 63, "listener_head": 66, "event_id": 0, "address": "선배님", "speech": "합쇼체", "note": "초면의 연장자에게 하는 말로 보았다.", "confirmed": 0}
+{"speaker_head": 64, "listener_head": 0, "event_id": 0, "address": "소형제", "speech": "반말", "note": "장난스럽고 친근한 반말. 자칭은 나 또는 이 노완동.", "confirmed": 0}
+{"speaker_head": 65, "listener_head": 0, "event_id": 0, "address": "귀하", "speech": "하오체", "note": "閣下는 '귀하', 少俠는 '소협'.", "confirmed": 0}
+{"speaker_head": 66, "listener_head": 0, "event_id": 0, "address": "애송이", "speech": "반말", "note": "초면의 젊은이를 하대한다. 臭小子는 고얀 놈으로 옮겼다.", "confirmed": 0}
+{"speaker_head": 67, "listener_head": 0, "event_id": 0, "address": "이놈", "speech": "반말", "note": "해라체. 원문 小子를 이놈으로 옮겼다. 이벤트 1015에서 정했다.", "confirmed": 0}
+{"speaker_head": 68, "listener_head": 0, "event_id": 0, "address": "자네", "speech": "하게체", "note": "악행을 쌓은 주인공을 꾸짖는 대사(458-1)에서는 이놈이라 부른다.", "confirmed": 0}
+{"speaker_head": 69, "listener_head": 0, "event_id": 0, "address": "너", "speech": "반말", "note": "해라체. 이벤트 1015에서는 주인공을 대마두라 부른다.", "confirmed": 0}
+{"speaker_head": 70, "listener_head": 0, "event_id": 0, "address": "소협", "speech": "하오체", "note": null, "confirmed": 0}
+{"speaker_head": 70, "listener_head": 51, "event_id": 0, "address": "시주", "speech": "하오체", "note": "정체를 따져 묻는 대목에서는 그대라고 부른다.", "confirmed": 0}
+{"speaker_head": 71, "listener_head": 0, "event_id": 0, "address": "너", "speech": "반말", "note": "해라체. 이벤트 1015에서 정했다.", "confirmed": 0}
+{"speaker_head": 72, "listener_head": 0, "event_id": 0, "address": "너", "speech": "반말", "note": "주인공의 실력에 감복한 호탕한 말투.", "confirmed": 0}
+{"speaker_head": 73, "listener_head": 0, "event_id": 0, "address": "자네", "speech": "하게체", "note": null, "confirmed": 0}
+{"speaker_head": 74, "listener_head": 0, "event_id": 0, "address": "젊은이", "speech": "반말(해라체)", "note": "2인칭은 너.", "confirmed": 0}
+{"speaker_head": 75, "listener_head": 0, "event_id": 0, "address": "자네", "speech": "하게체", "note": "조언자의 벗이라 조언자와 같은 말투로 맞췄다.", "confirmed": 0}
+{"speaker_head": 76, "listener_head": 0, "event_id": 0, "address": "귀하", "speech": "합쇼체", "note": "원문 閣下.", "confirmed": 0}
+{"speaker_head": 77, "listener_head": 0, "event_id": 0, "address": "마교의 요사한 놈", "speech": "반말", "note": "스승의 원수로 대한다.", "confirmed": 0}
+{"speaker_head": 77, "listener_head": 6, "event_id": 0, "address": "사부님", "speech": "합쇼체", "note": null, "confirmed": 0}
+{"speaker_head": 78, "listener_head": 0, "event_id": 0, "address": "그대, 귀하", "speech": "하오체", "note": "원문 你는 그대, 閣下는 귀하로 옮겼다.", "confirmed": 0}
+{"speaker_head": 78, "listener_head": 94, "event_id": 0, "address": "-", "speech": "하오체", "note": "이벤트 606. 경쟁 상대인 강호인끼리의 말투.", "confirmed": 0}
+{"speaker_head": 79, "listener_head": 0, "event_id": 0, "address": "애송이, 너", "speech": "반말", "note": "해체. 초상화를 여러 단역이 함께 쓴다. 이벤트 129의 공동파 제자만 귀하라 부르며 하오체.", "confirmed": 0}
+{"speaker_head": 80, "listener_head": 0, "event_id": 0, "address": "소협", "speech": "합쇼체", "note": "원문이 大俠이면 대협. 주인공을 육대파의 앞잡이로 여기는 이벤트 77, 78에서는 호칭 없이 반말(해라체).", "confirmed": 0}
+{"speaker_head": 81, "listener_head": 0, "event_id": 0, "address": "소협", "speech": "합쇼체", "note": null, "confirmed": 0}
+{"speaker_head": 81, "listener_head": 35, "event_id": 0, "address": "대사형", "speech": "합쇼체", "note": null, "confirmed": 0}
+{"speaker_head": 82, "listener_head": 0, "event_id": 0, "address": "귀하", "speech": "하오체", "note": "청첩을 낸 뒤에는 소협, 주인공이 화산파 제자일 때는 사형이라 부른다.", "confirmed": 0}
+{"speaker_head": 83, "listener_head": 0, "event_id": 0, "address": "시주", "speech": "하오체", "note": "화가 난 뒤에는 '이놈'이라 부르며 반말.", "confirmed": 0}
+{"speaker_head": 84, "listener_head": 0, "event_id": 0, "address": "귀하", "speech": "하오체", "note": "閣下는 '귀하'. 주인공을 죽이려 드는 232에서는 반말로 '이놈'. 217에서는 주인공을 '사형'이라 부른다.", "confirmed": 0}
+{"speaker_head": 84, "listener_head": 20, "event_id": 0, "address": "막 장문인", "speech": "하오체", "note": "이벤트 187~189의 숭산파 비 씨가 하는 말.", "confirmed": 0}
+{"speaker_head": 85, "listener_head": 0, "event_id": 0, "address": "소협, 그대", "speech": "하오체", "note": "주인공이 조롱하여 화가 난 뒤(174-4)에는 이놈이라 부르며 반말을 쓴다.", "confirmed": 0}
+{"speaker_head": 86, "listener_head": 0, "event_id": 0, "address": null, "speech": "반말", "note": "청성파 제자와 이름 없는 강호인 모두 주인공을 낮추어 본다. 싸움에 져서 목숨을 구걸하는 297에서만 대협, 소협이라 부르며 합쇼체를 쓴다.", "confirmed": 0}
+{"speaker_head": 87, "listener_head": 0, "event_id": 0, "address": "이 녀석", "speech": "반말", "note": "기본값. 이벤트 619에서는 교주가 주인공에게 마음을 준 뒤라 호칭을 공자로, 말투를 합쇼체로 바꿨다.", "confirmed": 0}
+{"speaker_head": 87, "listener_head": 25, "event_id": 0, "address": "교주", "speech": "합쇼체", "note": "이벤트 619에서 일행이 된 교주 남봉황을 배웅하는 말.", "confirmed": 0}
+{"speaker_head": 88, "listener_head": 0, "event_id": 0, "address": "-", "speech": "반말", "note": "해라체.", "confirmed": 0}
+{"speaker_head": 89, "listener_head": 0, "event_id": 0, "address": "공자", "speech": "해요체", "note": "447에서는 小弟弟를 동생으로 옮겼다.", "confirmed": 0}
+{"speaker_head": 90, "listener_head": 0, "event_id": 0, "address": "공자", "speech": "하오체", "note": "원문이 小子일 때는 젊은 친구라 부른다. 퉁명스럽게 대한다.", "confirmed": 0}
+{"speaker_head": 90, "listener_head": 90, "event_id": 0, "address": "이 형", "speech": "하게체", "note": "같은 초상화를 쓰는 설산파 제자끼리 나누는 대화. 老李를 이 형으로 옮겼다.", "confirmed": 0}
+{"speaker_head": 91, "listener_head": 0, "event_id": 0, "address": "이놈", "speech": "반말", "note": "해라체.", "confirmed": 0}
+{"speaker_head": 92, "listener_head": 0, "event_id": 0, "address": "이놈", "speech": "반말", "note": "적대.", "confirmed": 0}
+{"speaker_head": 92, "listener_head": 47, "event_id": 0, "address": "소사매", "speech": "반말", "note": "사형이 사매에게 쓰는 해라체.", "confirmed": 0}
+{"speaker_head": 93, "listener_head": 0, "event_id": 0, "address": "귀하", "speech": "하오체", "note": "閣下는 '귀하', 你는 '당신'. 개방 제자와 행인 모두 같은 말투.", "confirmed": 0}
+{"speaker_head": 94, "listener_head": 0, "event_id": 0, "address": "-", "speech": "반말", "note": "해라체. 침입자로 대한다.", "confirmed": 0}
+{"speaker_head": 94, "listener_head": 78, "event_id": 0, "address": "언 형", "speech": "하오체", "note": "이벤트 606에서 초상화 78번은 곤륜파의 언 씨다.", "confirmed": 0}
+{"speaker_head": 95, "listener_head": 0, "event_id": 0, "address": "귀하", "speech": "하오체", "note": "원문 閣下.", "confirmed": 0}
+{"speaker_head": 96, "listener_head": 0, "event_id": 0, "address": "시주", "speech": "하오체", "note": null, "confirmed": 0}
+{"speaker_head": 97, "listener_head": 0, "event_id": 0, "address": "이놈", "speech": "반말", "note": "적대.", "confirmed": 0}
+{"speaker_head": 97, "listener_head": 3, "event_id": 0, "address": "너", "speech": "반말", "note": "田兄은 '전 형'.", "confirmed": 0}
+{"speaker_head": 105, "listener_head": 0, "event_id": 0, "address": "손님", "speech": "해요체", "note": null, "confirmed": 0}
+{"speaker_head": 106, "listener_head": 0, "event_id": 0, "address": "손님", "speech": "해요체", "note": "客倌은 손님, 公子는 공자, 돈을 받은 뒤(이벤트 666)의 大老爺는 나리. 주인공을 미친 사람으로 여겨 내쫓는 665-2만 반말이다.", "confirmed": 0}
+{"speaker_head": 108, "listener_head": 0, "event_id": 0, "address": "소협", "speech": "합쇼체", "note": null, "confirmed": 0}
+{"speaker_head": 109, "listener_head": 0, "event_id": 0, "address": "공자", "speech": "해요체", "note": "직접 건넨 대사는 없고 이 공자라고 가리킨 것(493-6)에서 정했다.", "confirmed": 0}
+{"speaker_head": 109, "listener_head": 51, "event_id": 0, "address": "사촌 오라버니", "speech": "해요체", "note": "原文 表哥. 한 대사 안에서 되풀이될 때는 오라버니로 줄인다.", "confirmed": 0}
+{"speaker_head": 109, "listener_head": 53, "event_id": 0, "address": null, "speech": "해요체", "note": null, "confirmed": 0}
+{"speaker_head": 110, "listener_head": 0, "event_id": 0, "address": "자네", "speech": "하게체", "note": null, "confirmed": 0}
+{"speaker_head": 111, "listener_head": 0, "event_id": 0, "address": "젊은 형씨, 젊은 나리", "speech": "해요체", "note": "小哥는 젊은 형씨, 小爺는 젊은 나리.", "confirmed": 0}
+{"speaker_head": 112, "listener_head": 0, "event_id": 0, "address": "소협", "speech": "합쇼체", "note": null, "confirmed": 0}
+{"speaker_head": 113, "listener_head": 0, "event_id": 0, "address": "소협", "speech": "하오체", "note": null, "confirmed": 0}
+{"speaker_head": 114, "listener_head": 0, "event_id": 0, "address": "당신", "speech": "해요체", "note": "게임 안내 말투.", "confirmed": 0}

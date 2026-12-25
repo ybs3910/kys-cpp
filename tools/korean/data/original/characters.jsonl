@@ -1,0 +1,109 @@
+{"head_id": 0, "name_src": null, "name_ko": "주인공", "gender": "남", "profile": "현대에서 무협 세계로 들어온 젊은 남자. 이름은 플레이어가 정한다. 넉살 좋고 입이 가볍다. 현대 지식을 농담처럼 꺼낸다.", "speech": "윗사람과 초면인 협객에게는 합쇼체. 적대하는 상대에게는 건들거리는 반말.", "note": null}
+{"head_id": 1, "name_src": "胡斐", "name_ko": "호비", "gender": "남", "profile": "요동에 사는 젊은 협객. 별호는 설산비호. 호쾌하고 직선적이다. 아버지의 원수를 찾고 있다.", "speech": "하게체. 화가 나면 반말.", "note": null}
+{"head_id": 2, "name_src": "程靈素", "name_ko": "정영소", "gender": "여", "profile": "독수약왕의 제자. 스승이 죽은 뒤 약왕장을 지키는 젊은 여자. 독과 의술에 밝고 말이 야무지다.", "speech": "해요체", "note": null}
+{"head_id": 3, "name_src": "苗人鳳", "name_ko": "묘인봉", "gender": "남", "profile": "별호는 금면불, 타편천하무적수. 과묵하고 강직한 중년의 대협. 호일도의 옛 벗이며 독이 발린 검으로 그를 죽게 했다. 묘가검법을 쓴다.", "speech": "하게체. 적에게는 반말.", "note": null}
+{"head_id": 4, "name_src": "閻基", "name_ko": "염기", "gender": "남", "profile": "강남의 악덕 의원. 겉으로는 사람 좋은 척하지만 교활하다.", "speech": "하오체. 본색을 드러내면 반말.", "note": null}
+{"head_id": 5, "name_src": "張三丰", "name_ko": "장삼봉", "gender": "남", "profile": "무당산에 있는 장무기의 태사부. 장취산의 스승. 자애로운 노인으로 협의를 강조한다.", "speech": "반말", "note": null}
+{"head_id": 6, "name_src": "滅絕師太", "name_ko": "육대파 고수", "gender": "기타", "profile": "명교를 치러 온 육대파 쪽 고수. 이름과 성별은 묶음에 나오지 않는다. 주인공을 오만방자한 젊은것이라 꾸짖고, 지고 나서도 콧방귀를 뀌며 물러간다.", "speech": "해라체", "note": null}
+{"head_id": 7, "name_src": null, "name_ko": "석벽을 연구하는 무림인", "gender": "남", "profile": "협객도 석실에서 석벽의 주해를 따지고 있는 무림 인물. 이름은 묶음에 나오지 않는다.", "speech": "하오체", "note": null}
+{"head_id": 8, "name_src": "唐文亮", "name_ko": "당문량", "gender": "남", "profile": "공동파 장문인. 칠상권을 자랑하며 거만하다. 마교를 적대한다.", "speech": "하게체", "note": null}
+{"head_id": 9, "name_src": "張無忌", "name_ko": "장무기", "gender": "남", "profile": "무당 장취산의 아들. 사손의 의자. 현명신장의 한독에 당했다가 구양신공으로 나았다. 순박하고 예의 바른 청년. 동료가 될 수 있다.", "speech": "합쇼체", "note": null}
+{"head_id": 10, "name_src": null, "name_ko": "명교 고수(광명성화진)", "gender": "남", "profile": "명교의 광명성화진을 이루는 여섯 고수 가운데 하나. 진을 깨뜨린 주인공을 점잖게 격려한다.", "speech": "하게체", "note": null}
+{"head_id": 11, "name_src": "楊左使", "name_ko": "양좌사", "gender": "남", "profile": "명교의 광명좌사. 주인공에게 다친 적이 있다. 위일소(복왕)와 티격태격한다.", "speech": "하게체", "note": null}
+{"head_id": 12, "name_src": null, "name_ko": "명교 원로(광명성화진)", "gender": "남", "profile": "명교의 광명성화진을 이루는 여섯 고수 가운데 하나. 스스로를 늙은이라 일컫는 원로. 호탕하게 패배를 인정한다.", "speech": "하게체", "note": null}
+{"head_id": 13, "name_src": "謝遜", "name_ko": "사손", "gender": "남", "profile": "금모사왕. 장무기의 의부. 두 눈이 멀었고 북쪽 외딴섬에 홀로 지내며 성곤에게 복수할 방도를 궁리한다. 퉁명스럽다.", "speech": "반말", "note": null}
+{"head_id": 14, "name_src": null, "name_ko": "명교 원로(광명성화진)", "gender": "남", "profile": "명교의 광명성화진을 이루는 여섯 고수 가운데 하나. 젊은 세대의 실력을 인정하는 원로.", "speech": "하게체", "note": null}
+{"head_id": 15, "name_src": "金花婆婆", "name_ko": "금화파파", "gender": "여", "profile": "영사도에 사는 노파. 정체는 명교 사대호법의 으뜸인 자삼용왕이다. 꼬장꼬장하고 자존심이 세다. 스스로를 이 할미, 이 늙은이라 일컫는다.", "speech": "반말. 노인이 아랫사람을 하대하는 말투(-느냐, -구나, -마, -거라).", "note": null}
+{"head_id": 16, "name_src": "胡青牛", "name_ko": "호청우", "gender": "남", "profile": "접곡의선. 호접곡의 의원. 어린 장무기를 돌보았다. 낯선 이에게 괴팍하다. 아내가 금화파파에게 잡혀갔다.", "speech": "하게체", "note": null}
+{"head_id": 17, "name_src": "王難姑", "name_ko": "왕난고", "gender": "여", "profile": "접곡의선 호청우의 아내이자 동문 사매. 독술에 능해 독선이라 불린다. 금화파파에게 영사도로 잡혀갔다가 주인공에게 구출되었다. 주인공에게 고마워하며 상냥하게 대한다.", "speech": "해요체", "note": null}
+{"head_id": 18, "name_src": "成崑", "name_ko": "성곤", "gender": "남", "profile": "혼원벽력수. 사손의 사부. 승려 차림으로 명교에 숨어든 악인. 양정천에게 아내를 빼앗긴 원한으로 명교와 육대파의 싸움을 꾸몄다.", "speech": "반말(해라체). 상대를 깔보며 내려다보는 말투.", "note": null}
+{"head_id": 19, "name_src": "岳不群", "name_ko": "악불군", "gender": "남", "profile": "화산파 장문인. 점잖고 겸손한 말씨를 쓰지만 속셈이 깊다. 오악파 장문인 자리를 차지한다.", "speech": "하오체. 스스로를 낮추는 표현을 즐겨 쓴다.", "note": null}
+{"head_id": 20, "name_src": "莫大", "name_ko": "막대", "gender": "남", "profile": "형산파 장문인. 말수가 적고 퉁명스럽다.", "speech": "동료 장문인에게는 하오체. 젊은 사람에게는 하게체.", "note": null}
+{"head_id": 21, "name_src": "定閒", "name_ko": "정한", "gender": "여", "profile": "사태라 불리는 비구니. 오악검파 한 문파를 이끄는 장문인. 차분하고 곧다.", "speech": "하오체", "note": null}
+{"head_id": 22, "name_src": "左冷禪", "name_ko": "좌냉선", "gender": "남", "profile": "숭산파 장문인이자 오악검파 맹주. 오파를 합쳐 장문인이 되려는 야심가. 말로 상대를 몰아붙인다.", "speech": "동료 장문인에게는 하오체. 주인공에게는 반말.", "note": null}
+{"head_id": 23, "name_src": "天門", "name_ko": "천문", "gender": "남", "profile": "태산파 장문인인 도사. 성미가 급하고 강직하다.", "speech": "하오체", "note": null}
+{"head_id": 24, "name_src": "余滄海", "name_ko": "여창해", "gender": "남", "profile": "청성파 장문인. 벽사검보를 노려 복위표국을 멸문시킨 원흉. 오만하고 굽히지 않는다.", "speech": "반말(해라체)", "note": null}
+{"head_id": 25, "name_src": "藍鳳凰", "name_ko": "남봉황", "gender": "여", "profile": "묘족 여인으로 젊은 교주. 하철수와 교주 자리를 다툰다. 위소보를 위 공자라 부르며 감싼다. 성미가 급해 걸핏하면 손을 쓰지만 대담하고 솔직하다. 자신을 소녀라 부른다. 싸움 뒤 주인공의 일행이 될 수 있다.", "speech": "해요체. 자칭은 소녀 또는 저.", "note": null}
+{"head_id": 26, "name_src": "任我行", "name_ko": "임아행", "gender": "남", "profile": "일월신교의 전임 교주. 동방불패에게 자리를 빼앗기고 매장 밑 서호 바닥의 지하 감옥에 갇혀 있었다. 호방하고 오만하며 잘 웃는다. 자신을 노부라 이른다.", "speech": "반말", "note": null}
+{"head_id": 27, "name_src": "東方不敗", "name_ko": "동방불패", "gender": "남", "profile": "일월신교 교주. 임아행의 자리를 찬탈했다. 규화보전을 익힌 뒤 여자처럼 꾸미고 말한다.", "speech": "아랫사람과 적에게는 반말. 임아행에게는 하오체.", "note": null}
+{"head_id": 28, "name_src": "平一指", "name_ko": "평일지", "gender": "남", "profile": "별호는 살인명의. 괴팍하고 퉁명스러운 의원. 전백광에게 원한이 있다.", "speech": "반말(해라체)", "note": null}
+{"head_id": 29, "name_src": "田伯光", "name_ko": "전백광", "gender": "남", "profile": "채화음적. 호색하고 뻔뻔하지만 꾸밈없고 호쾌하다. 평일지의 딸을 욕보여 평일지의 원한을 샀다. 주인공의 동료가 될 수 있다.", "speech": "반말(해체). 주인공을 형제라 부른다.", "note": null}
+{"head_id": 30, "name_src": "風清揚", "name_ko": "풍청양", "gender": "남", "profile": "화산 사과애에 숨어 사는 화산파의 노선배. 영호충의 태사숙. 악불군을 얕보며, 영호충에게 독고구검을 전한다.", "speech": "반말. 손아랫사람에게 쓰는 해라체. 자칭은 나, 이 풍모.", "note": null}
+{"head_id": 31, "name_src": "梅莊三莊主", "name_ko": "매장 삼장주", "gender": "남", "profile": "매장 네 장주 가운데 셋째. 일월신교 소속으로 매장에서 임노괴를 지킨다. 주인공에게 앙심을 품고 형들에게 응징을 부추긴다.", "speech": "주인공에게는 이놈이라 부르며 해라체 반말. 의형들에게는 하오체.", "note": null}
+{"head_id": 32, "name_src": "梅莊四莊主", "name_ko": "매장 사장주", "gender": "남", "profile": "매장 네 장주 가운데 넷째(흑백자가 四弟라 부른다). 일월신교 소속. 성미가 급하고 주인공에게 적대적이다.", "speech": "주인공에게는 이놈이라 부르며 해라체 반말. 의형들에게는 하오체.", "note": null}
+{"head_id": 33, "name_src": "黑白子", "name_ko": "흑백자", "gender": "남", "profile": "매장의 이장주. 바둑에 미쳐 기보를 탐낸다. 평소에는 점잖게 굴지만 욕심이 앞서면 수단을 가리지 않는다. 일월신교 소속.", "speech": "주인공에게는 소협이라 부르며 하오체. 적대하는 장면에서는 해라체 반말. 큰형에게는 하오체, 아우들에게는 하게체.", "note": null}
+{"head_id": 34, "name_src": "黃鐘公", "name_ko": "황종공", "gender": "남", "profile": "매장의 대장주. 금의 고수. 점잖고 도의를 따지는 노인. 일월신교 소속.", "speech": "주인공에게는 소협이라 부르며 하오체. 아우들에게는 하게체.", "note": null}
+{"head_id": 35, "name_src": "令狐沖", "name_ko": "영호충", "gender": "남", "profile": "화산파의 대제자였으나 파문당해 주인공을 따라 강호를 떠돈다. 악불군을 여전히 사부로 받든다.", "speech": "윗사람에게는 합쇼체. 주인공과 사제들, 적대하는 상대에게는 반말.", "note": null}
+{"head_id": 36, "name_src": "林平之", "name_ko": "임평지", "gender": "남", "profile": "복위표국 총표두의 아들. 청성파에 부모를 잃고 복수에 매달리는 젊은 공자. 예의는 차리지만 성미가 급하고 원한이 깊다.", "speech": "하오체", "note": null}
+{"head_id": 37, "name_src": "狄雲", "name_ko": "적운", "gender": "남", "profile": "누명을 쓰고 옥살이를 한 순박한 청년. 스스로를 불행한 사람이라 여긴다. 정전에게 신조경을 배웠다.", "speech": "합쇼체", "note": null}
+{"head_id": 38, "name_src": "石破天", "name_ko": "석파천", "gender": "남", "profile": "글을 모르는 순박한 젊은이. 어머니와 개 소황을 찾아다닌다. 주인공을 형님이라 부르며 따르고, 협객도에서 석벽 도보를 깨쳐 태현신공을 익힌다. 석 방주라고도 불린다.", "speech": "주인공에게는 해요체. 도주 같은 어른에게는 소인이라 자칭하며 합쇼체. 속말(<...>)은 혼잣말 반말.", "note": null}
+{"head_id": 39, "name_src": "龍島主", "name_ko": "용도주", "gender": "남", "profile": "협객도의 두 도주 가운데 형. 수십 년 동안 석벽의 도보를 연구해 온 노인. 점잖고 예의 바르다.", "speech": "하오체", "note": null}
+{"head_id": 40, "name_src": "木島主", "name_ko": "목도주", "gender": "남", "profile": "협객도의 두 도주 가운데 아우. 용도주를 형님이라 부른다. 말수가 적다.", "speech": "하오체", "note": null}
+{"head_id": 41, "name_src": "賞善罰惡使者", "name_ko": "상선벌악사자", "gender": "남", "profile": "협객도 도주의 명으로 동패를 들고 각 문파 장문인을 초청하러 다니는 사자. 협객도에서는 손님을 안내한다.", "speech": "하오체", "note": null}
+{"head_id": 42, "name_src": "賞善罰惡使者", "name_ko": "상선벌악사자", "gender": "남", "profile": "협객도 상선벌악사자 두 사람 가운데 다른 한 명.", "speech": "하오체", "note": null}
+{"head_id": 43, "name_src": null, "name_ko": "설산파 장문인", "gender": "남", "profile": "능소성의 주인인 설산파 장문인. 성은 백씨(白某라 자칭). 자존심이 세다.", "speech": "대등한 강호인에게는 하오체. 아랫사람에게는 반말.", "note": null}
+{"head_id": 44, "name_src": "南海鱷神", "name_ko": "남해악신", "gender": "남", "profile": "만악담의 주인. 본래 악노삼이라 불리지만 스스로는 악노이라 우긴다. 거칠고 단순하며 한번 한 말은 지킨다. 주인공에게 져서 주인공을 사부로 모시게 되지만 고분고분하지는 않다.", "speech": "반말(해라체)", "note": null}
+{"head_id": 45, "name_src": "薛慕華", "name_ko": "설모화", "gender": "남", "profile": "소성하의 제자. 의술이 뛰어나 염왕적이라 불리는 설신의. 사부 소성하를 깍듯이 모신다.", "speech": "합쇼체", "note": null}
+{"head_id": 46, "name_src": "丁春秋", "name_ko": "정춘추", "gender": "남", "profile": "성수파의 장문인. 제자들이 성수노선이라 떠받든다. 사부를 벼랑에서 떨어뜨린 소요파의 반도. 어린애 같은 얼굴이다. 오만하고 잔인하다.", "speech": "반말", "note": null}
+{"head_id": 47, "name_src": "阿紫", "name_ko": "아자", "gender": "여", "profile": "사부의 물건(신목왕정) 때문에 사형들에게 쫓기는 막내 제자. 독장을 익힌다. 제멋대로이고 잔인하며 남을 속여 골탕 먹이기를 즐긴다. 철축을 종으로 부린다.", "speech": "반말. 사형에게는 해요체.", "note": null}
+{"head_id": 48, "name_src": "鐵丑", "name_ko": "철추", "gender": "남", "profile": "복면을 쓰고 아자를 따르는 종. 빙잠의 정화를 몸에 빨아들였다. 아자에게 무조건 복종하며 자신을 소인이라 낮춘다.", "speech": "합쇼체", "note": null}
+{"head_id": 49, "name_src": null, "name_ko": "소림사 꼬마 스님", "gender": "남", "profile": "사부 일행과 헤어져 길을 잃은 소림사의 젊은 중. 절에서 허드렛일을 하며 무공은 낮다고 한다. 순박하고 계율을 곧이곧대로 지킨다. 스스로를 소승이라 부르고 주인공을 시주라 부른다.", "speech": "합쇼체", "note": null}
+{"head_id": 50, "name_src": "喬峰", "name_ko": "교봉", "gender": "남", "profile": "개방 방주. 호쾌하고 당당한 호걸. 거란인 출신임이 드러나 방주 자리에서 물러난다.", "speech": "하오체", "note": null}
+{"head_id": 51, "name_src": "慕容復", "name_ko": "모용복", "gender": "남", "profile": "고소 모용가의 공자. 대연 황족의 후예로 나라를 되찾는 일에 집착한다. 겉으로는 점잖으나 오만하고 약속을 쉽게 뒤집으며 남의 약점을 쥐고 흔든다.", "speech": "하오체. 사촌 누이 왕어언과 아랫사람으로 보는 상대에게는 반말.", "note": null}
+{"head_id": 52, "name_src": "蘇星河", "name_ko": "소성하", "gender": "남", "profile": "소요파의 큰제자인 노인. 사부가 남긴 진롱 기국을 삼십 년 동안 지키며 풀 사람을 기다렸다. 바둑에 빠져 무공이 사제 정춘추만 못했고 그에게 맞아 무공을 잃었다. 스스로를 이 늙은이(老朽)라 부른다.", "speech": "하오체. 제자에게는 반말.", "note": null}
+{"head_id": 53, "name_src": "段譽", "name_ko": "단예", "gender": "남", "profile": "주인공의 일행인 서생풍의 젊은이. 스스로를 소생이라 부른다. 무량산 옥상을 닮은 왕어언을 신선 누님이라 부르며 넋을 잃는다.", "speech": "합쇼체", "note": null}
+{"head_id": 54, "name_src": "袁承志", "name_ko": "원승지", "gender": "남", "profile": "강호의 은원을 피해 해외 발니도에 은거한 협객. 벽혈검, 금사검과 인연이 있다. 스스로를 원 모라 일컫고 젊은이를 타이르듯 점잖게 말한다. 정도를 중시한다. 동료로 들어올 수 있다.", "speech": "하오체", "note": null}
+{"head_id": 55, "name_src": "郭靖", "name_ko": "곽정", "gender": "남", "profile": "결말에서 주인공을 꾸짖는 정파 협객. 결말 직전 악행을 쌓은 주인공을 막아서는 정파 고수 무리의 하나. 무예를 닦는 목적은 의를 행하고 약한 이를 돕는 데 있다고 꾸짖는다.", "speech": "하오체", "note": null}
+{"head_id": 56, "name_src": "黃蓉", "name_ko": "황용", "gender": "여", "profile": "결말에서 주인공을 막는 정파 고수. 결말 직전 악행을 쌓은 주인공을 막아서는 정파 고수 무리의 하나. 주인공을 잘 가르치지 못한 것을 자기들 잘못이라 말한다.", "speech": "하오체", "note": null}
+{"head_id": 57, "name_src": null, "name_ko": "결말에서 주인공을 막는 정파 노고수", "gender": "남", "profile": "결말 직전 악행을 쌓은 주인공을 가장 먼저 불러 세우는 정파 고수. 주인공을 이놈이라 부른다.", "speech": "반말(해라체)", "note": null}
+{"head_id": 58, "name_src": "楊過", "name_ko": "양과", "gender": "남", "profile": "신조협려의 주인공. 한쪽 팔을 잃고 정화의 독에 중독된 채 신조와 함께 골짜기에 머문다. 아내 소용녀를 그리워한다. 예의 바르고 정이 깊다. 자신을 양모라 일컫는다.", "speech": "하오체", "note": null}
+{"head_id": 59, "name_src": "小龍女", "name_ko": "소용녀", "gender": "여", "profile": "양과의 아내이자 옛 스승. 절정곡 바닥에서 십육 년을 홀로 살았다. 말수가 적고 담담하다.", "speech": "해요체", "note": null}
+{"head_id": 60, "name_src": null, "name_ko": "결말에서 주인공을 막는 악인 고수", "gender": "남", "profile": "결말 직전 선행을 쌓은 주인공을 막아서는 악인 고수 무리의 하나. 무리를 대표해 주인공을 불러 세우고, 진 뒤에는 무리를 데리고 물러난다.", "speech": "반말(해라체)", "note": null}
+{"head_id": 61, "name_src": "歐陽克", "name_ko": "구양극", "gender": "남", "profile": "백타산의 소주. 서독 구양봉의 조카. 호색하고 오만하며 수단을 가리지 않는다.", "speech": "반말(거만한 -다, -느냐 체)", "note": null}
+{"head_id": 62, "name_src": null, "name_ko": "결말에서 주인공을 막는 악인 고수", "gender": "남", "profile": "결말 직전 선행을 쌓은 주인공을 막아서는 악인 고수 무리의 하나. 말보다 손이 앞선다.", "speech": "반말(해라체)", "note": null}
+{"head_id": 63, "name_src": "程英", "name_ko": "정영", "gender": "기타", "profile": "오행기문에 밝은 동료. 주인공 일행에 있을 때 영고에게 오행기문을 아는 이가 혼자만은 아니라고 말하는 인물. 묶음만으로는 이름과 성별을 알 수 없다.", "speech": "합쇼체", "note": null}
+{"head_id": 64, "name_src": "周伯通", "name_ko": "주백통", "gender": "남", "profile": "별호 노완동. 백화곡에 사는 늙은 고수. 아이처럼 천진하고 장난과 무공 겨루기를 좋아한다. 좌우호박지술을 창안했다. 자신을 노완동이라 부른다.", "speech": "장난스럽고 가벼운 반말(-야, -어, -지)", "note": null}
+{"head_id": 65, "name_src": "一燈", "name_ko": "일등", "gender": "남", "profile": "출가하기 전에는 대리의 단황야였던 노승. 영고(유귀비)의 아이를 살리지 않은 죄책감을 안고 산다. 나중에 백화곡에 은거한다.", "speech": "하오체. 자신을 나 또는 늙은 중이라 한다.", "note": null}
+{"head_id": 66, "name_src": "瑛姑", "name_ko": "영고", "gender": "여", "profile": "흑룡담(흑소)에 은거한 나이 든 여인. 별호는 신산자. 아이를 잃은 일로 단황야에게 깊은 원한을 품고 있다. 날카롭고 쌀쌀맞다.", "speech": "반말(아랫사람을 대하는 -다, -느냐 체)", "note": null}
+{"head_id": 67, "name_src": null, "name_ko": "결말에서 주인공을 막는 악인 고수", "gender": "남", "profile": "결말 직전 선행을 쌓은 주인공을 막아서는 악인 고수 무리의 하나. 주인공이 십사천서에서 깨달은 오묘한 이치를 캐내려 한다.", "speech": "반말(해라체)", "note": null}
+{"head_id": 68, "name_src": "丘處機", "name_ko": "구처기", "gender": "남", "profile": "전진교 장문인인 늙은 도사. 주인공이 구 장문인, 도장이라 부르고 스스로 늙은 도사라 한다. 성미가 급하지만 품행이 바른 젊은이는 아껴 비급을 준다.", "speech": "하게체", "note": null}
+{"head_id": 69, "name_src": null, "name_ko": "결말에서 주인공을 막는 정파 노고수", "gender": "남", "profile": "결말 직전 악행을 쌓은 주인공을 막아서는 정파 고수 무리를 이끈다. 주인공을 대마두라 부르며, 지고 나서는 하늘의 뜻이라 탄식한다.", "speech": "반말(해라체)", "note": null}
+{"head_id": 70, "name_src": "玄慈", "name_ko": "현자", "gender": "남", "profile": "소림사 방장. 스스로를 노납이라 부르는 점잖은 고승. 교봉의 출생과 엽이랑에 얽힌 비밀을 감추고 있다.", "speech": "하오체", "note": null}
+{"head_id": 71, "name_src": null, "name_ko": "결말에서 주인공을 막는 악인 고수", "gender": "남", "profile": "결말 직전 선행을 쌓은 주인공을 막아서는 악인 고수 무리의 하나. 십사천서의 비밀을 털어놓으라고 을러댄다.", "speech": "반말(해라체)", "note": null}
+{"head_id": 72, "name_src": "孔八拉", "name_ko": "공팔랍", "gender": "기타", "profile": "게임 세계 밖의 사람이라는 ”게임계의 사대천왕” 가운데 하나. 주인공에게 ”무림신장”을 돌려준다. 스스로도 괴상한 인물임을 안다. 호탕하고 거침없다. 성별은 장면만으로 알 수 없다.", "speech": "반말", "note": null}
+{"head_id": 73, "name_src": null, "name_ko": "조언자", "gender": null, "profile": "주인공에게 강호의 정보를 알려 주는 인물. 신원은 확인되지 않았다.", "speech": "하게체.", "note": null}
+{"head_id": 74, "name_src": "李丑", "name_ko": "이추", "gender": "남", "profile": "남현과 이름을 나란히 하는 ”남현북추”의 북추. 눈밭에 사는 괴짜 노인. 지혜과를 받고 무림의 비밀을 알려 준다. 남현을 늙은이라 부르며 깎아내린다.", "speech": "예스러운 반말(해라체: -다, -느냐, -어라, -마)", "note": null}
+{"head_id": 75, "name_src": "林廚子", "name_ko": "임주자", "gender": "남", "profile": "”게임계의 사대천왕” 가운데 하나. 요리 솜씨가 좋은 요리사로 조언자의 좋은 벗이다. 황하와 장강 어귀 사이 바닷가에 산다. 넉살이 좋다. 성별은 추정이다.", "speech": "하게체", "note": null}
+{"head_id": 76, "name_src": null, "name_ko": "무당파 제자", "gender": "남", "profile": "무당산에서 손님을 맞는 무당파 제자. 공손하다.", "speech": "합쇼체", "note": null}
+{"head_id": 77, "name_src": "峨嵋弟子", "name_ko": "아미파 제자", "gender": "여", "profile": "멸절사태의 제자인 아미파 여제자.", "speech": "스승에게는 합쇼체. 적에게는 반말.", "note": null}
+{"head_id": 78, "name_src": null, "name_ko": "곤륜파 제자", "gender": "남", "profile": "곤륜산에서 손님을 맞는 곤륜파 제자. 장문인 하태충을 사숙이라 부른다. 연성결을 다투는 자리(이벤트 606)에서는 같은 초상화가 곤륜파의 언 씨 고수로 나온다.", "speech": "하오체", "note": null}
+{"head_id": 79, "name_src": null, "name_ko": "강호 사내(단역)", "gender": "남", "profile": "여러 단역이 함께 쓰는 초상화. 공동파 문지기 제자(124, 125, 129), 술 마시는 넷째와 다섯째(660), 강호 소문을 전하는 두 사내(929)가 쓴다.", "speech": "주인공에게는 낮추어 보는 해체 반말. 자기 문파 어른은 높인다.", "note": null}
+{"head_id": 80, "name_src": null, "name_ko": "명교 교도", "gender": "남", "profile": "명교 분타를 지키는 교도. 중원에서 온 주인공을 육대파의 앞잡이로 여겨 덤비지만, 지고 나면 목숨을 빌고 명교를 구한 뒤에는 은혜에 감사한다. 초상화를 여러 교도가 함께 쓴다.", "speech": "적으로 여길 때는 반말(해라체). 굴복하거나 감사할 때는 합쇼체.", "note": null}
+{"head_id": 81, "name_src": null, "name_ko": "화산파 제자", "gender": "남", "profile": "화산파 산문에서 손님을 맞는 제자. 악불군의 제자이며 영호충의 사제다.", "speech": "합쇼체", "note": null}
+{"head_id": 82, "name_src": null, "name_ko": "형산파 제자", "gender": "남", "profile": "형산 어귀에서 손님을 맞고 청첩을 확인하는 형산파 제자. 유정풍을 사숙이라 부른다.", "speech": "하오체", "note": null}
+{"head_id": 83, "name_src": null, "name_ko": "항산파 여승", "gender": "여", "profile": "항산파 견성봉을 지키는 여승.", "speech": "하오체. 화가 나면 반말.", "note": null}
+{"head_id": 84, "name_src": null, "name_ko": "숭산파 제자", "gender": "남", "profile": "숭산파 사람들이 함께 쓰는 초상화. 이벤트 187~189에서는 막대를 찾아온 숭산파의 비 씨(막대가 '비 형'이라 부른다), 그 밖에는 좌냉선의 제자들이다.", "speech": "외부인과 다른 문파 장문인에게는 하오체. 사형에게는 합쇼체. 적에게는 반말.", "note": null}
+{"head_id": 85, "name_src": null, "name_ko": "태산파 문인 등 무명 인물", "gender": "남", "profile": "여러 무명 인물이 함께 쓰는 초상화. 태산을 지키는 태산파 문인, 강호의 소문을 들려주는 무림인, 강남에 온 태산파 사형제 등으로 나온다.", "speech": "하오체", "note": null}
+{"head_id": 86, "name_src": null, "name_ko": "청성파 제자", "gender": "남", "profile": "여러 인물이 함께 쓰는 초상화. 청성사수(후인영, 후인웅, 나인걸, 우인호)를 비롯한 청성파 제자들이 쓰고, 강호 소문을 전하는 이름 없는 강호인(505, 577)도 쓴다. 청성파 제자들은 거만하고 주인공을 얕본다.", "speech": "반말. 목숨을 구걸할 때(297)는 합쇼체.", "note": null}
+{"head_id": 87, "name_src": null, "name_ko": "오독교 교도", "gender": "기타", "profile": "오독교의 묘인 교도 무리. 교주 남봉황을 따른다. 한인을 믿지 않으며 주인공을 붙잡아 교주에게 바치려 한다. 주인공은 이들을 여자(妳們)로 부르지만 스스로는 兄弟們이라 하여 성별이 분명하지 않다.", "speech": "반말", "note": null}
+{"head_id": 88, "name_src": null, "name_ko": "일월신교 교도", "gender": "남", "profile": "흑목애 어귀를 지키는 일월신교 교도. 교주를 찬양하는 구호를 왼다.", "speech": "반말(해라체). 교주 찬양 구호는 한자음 그대로 읊는다.", "note": null}
+{"head_id": 89, "name_src": null, "name_ko": "젊은 여인", "gender": "여", "profile": "주인공에게 살갑게 말을 거는 젊은 여인들. 여럿이 함께 쓰는 초상화로 보인다.", "speech": "해요체", "note": null}
+{"head_id": 90, "name_src": "雪山派弟子", "name_ko": "설산파 제자", "gender": "남", "profile": "능소성을 지키는 설산파 제자들. 여러 제자가 같은 초상화를 쓴다. 장문인을 장문인 사숙이라 부른다. 외부인에게 퉁명스럽다.", "speech": "주인공에게는 하오체. 동문끼리는 하게체.", "note": null}
+{"head_id": 91, "name_src": null, "name_ko": "금륜사 승려", "gender": "남", "profile": "대륜사와 금륜사를 지키는 승려. 금륜법왕을 사부라 부른다. 거칠고 주인공을 이놈이라 부른다.", "speech": "반말(해라체)", "note": null}
+{"head_id": 92, "name_src": null, "name_ko": "아자의 이사형", "gender": "남", "profile": "아자의 둘째 사형. 사부의 명으로 아자를 데려가고 신목왕정을 되찾으러 왔다. 위압적이다.", "speech": "반말", "note": null}
+{"head_id": 93, "name_src": null, "name_ko": "개방 제자와 강호 행인", "gender": "남", "profile": "여러 사람이 함께 쓰는 초상화. 개방의 거지 제자, 강호의 소문을 전하는 행인(장삼, 이사 등)으로 나온다.", "speech": "주인공에게는 하오체. 같은 초상화끼리 주고받는 대화는 하게체.", "note": null}
+{"head_id": 94, "name_src": null, "name_ko": "연성결을 노리는 강호인", "gender": "남", "profile": "연성결을 차지하려고 모여든 여러 문파 고수 가운데 하나. 곤륜파의 언 씨를 비꼰다.", "speech": "하오체", "note": null}
+{"head_id": 95, "name_src": null, "name_ko": "전진교 도사", "gender": "남", "profile": "중양궁 어귀를 지키는 전진교 도사. 예의를 차리지만 단호하다.", "speech": "하오체", "note": null}
+{"head_id": 96, "name_src": "少林寺僧人", "name_ko": "소림사 승려", "gender": "남", "profile": "소림사 산문을 지키는 승려. 주인공을 시주라 부른다.", "speech": "하오체", "note": null}
+{"head_id": 97, "name_src": null, "name_ko": "신룡교 무리", "gender": "남", "profile": "전귀농과 손잡고 눈먼 묘인봉을 습격해 비호외전을 빼앗으려는 신룡교 교도.", "speech": "반말", "note": null}
+{"head_id": 104, "name_src": "神鵰", "name_ko": "신조", "gender": "기타", "profile": "동굴 앞에서 큰 구렁이와 싸우던 영성 있는 큰 수리. 울음소리만 낸다.", "speech": "울음소리", "note": null}
+{"head_id": 105, "name_src": null, "name_ko": "객잔 주인", "gender": "남", "profile": "여러 객잔에서 함께 쓰는 초상화. 손님에게 숙박을 권하고, 돈이 없으면 내쫓는다.", "speech": "해요체", "note": null}
+{"head_id": 106, "name_src": "店小二", "name_ko": "점소이", "gender": "남", "profile": "여러 객잔과 가게의 점소이가 함께 쓰는 초상화. 수다스럽고 소문에 밝으며 돈을 밝힌다.", "speech": "해요체", "note": null}
+{"head_id": 107, "name_src": "陽頂天", "name_ko": "양정천", "gender": "남", "profile": "명교의 전 교주. 이벤트 90에서는 부인에게 남긴 유서의 글로만 나온다.", "speech": "하오체(부인에게 남기는 유서의 문어체)", "note": null}
+{"head_id": 108, "name_src": null, "name_ko": "곤륜파에 잡혀 온 의원", "gender": "남", "profile": "하태충의 부인을 고치지 못하면 죽게 된 의원. 주인공에게 살려 달라고 매달린다.", "speech": "합쇼체", "note": null}
+{"head_id": 109, "name_src": "王語嫣", "name_ko": "왕어언", "gender": "여", "profile": "모용복의 사촌 누이. 각 문파 무공에 해박하나 자신은 무공을 못한다. 사촌 오라버니만 따르지만 그의 신의 없는 행동은 나무란다.", "speech": "해요체", "note": null}
+{"head_id": 110, "name_src": null, "name_ko": "소림사 비질하는 노승", "gender": "남", "profile": "소림사에서 비질을 하는 노인. 건망증이 있어 경서를 잃어버렸다. 같은 당부를 되풀이한다.", "speech": "하게체", "note": null}
+{"head_id": 111, "name_src": "韋小寶", "name_ko": "위소보", "gender": "남", "profile": "각지의 객잔을 돌며 물건을 파는 장사꾼. 넉살 좋고 말주변이 좋다. 스스로를 소보라 부른다.", "speech": "해요체", "note": null}
+{"head_id": 112, "name_src": "霍青桐", "name_ko": "곽청동", "gender": "여", "profile": "회족 수령의 딸. 별호는 취우황삼. 부족의 용사를 이끌고 성물 가란경을 되찾으려 한다. 진가락을 기다린다.", "speech": "합쇼체", "note": null}
+{"head_id": 113, "name_src": null, "name_ko": "회족 사람", "gender": "남", "profile": "금륜사에 가란경을 빼앗긴 회족 사람. 알라를 믿는다.", "speech": "하오체", "note": null}
+{"head_id": 114, "name_src": "軟體娃娃", "name_ko": "연체왜왜", "gender": "기타", "profile": "게임 회사 연체세계의 마스코트. 주인공에게 게임 세계와 조작법을 알려 주는 안내역. 상냥하지만 살짝 잔소리를 한다.", "speech": "해요체", "note": null}
