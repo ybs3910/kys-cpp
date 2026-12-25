@@ -179,7 +179,8 @@ def import_scripts(conn, scripts_dir):
              "new": 0, "same": 0, "changed": 0, "removed": 0, "orphaned": 0}
 
     for event_id, path in files.items():
-        lines, dynamic = parse_script(path.read_text(encoding="utf-8-sig"))
+        body = path.read_text(encoding="utf-8-sig")
+        lines, dynamic = parse_script(body)
         stats["dynamic"] += [f"{path.name}:{line_no}" for line_no in dynamic]
         existing = {
             seq: (src, ko)
@@ -196,6 +197,9 @@ def import_scripts(conn, scripts_dir):
             "ON CONFLICT (event_id) DO UPDATE SET script = excluded.script, "
             "line_count = excluded.line_count",
             (event_id, path.name, len(lines)))
+        conn.execute(
+            "INSERT INTO scripts (event_id, body) VALUES (?, ?) "
+            "ON CONFLICT (event_id) DO UPDATE SET body = excluded.body", (event_id, body))
 
         for line in lines:
             key = (event_id, line["seq"])

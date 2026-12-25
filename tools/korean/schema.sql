@@ -32,6 +32,12 @@ CREATE TABLE IF NOT EXISTS lines (
 );
 
 CREATE INDEX IF NOT EXISTS lines_by_head ON lines (head_id);
+
+-- 이벤트 스크립트 원문. 작업 묶음에서 분기 구조(if, else, exit)를 보여 주는 데 쓴다.
+CREATE TABLE IF NOT EXISTS scripts (
+    event_id INTEGER PRIMARY KEY REFERENCES events (event_id),
+    body     TEXT NOT NULL
+);
 CREATE INDEX IF NOT EXISTS lines_by_status ON lines (status);
 
 -- 화자(초상화 번호) 하나가 한 행.
